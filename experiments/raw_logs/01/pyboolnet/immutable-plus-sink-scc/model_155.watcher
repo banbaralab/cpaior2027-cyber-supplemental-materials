@@ -1,0 +1,186 @@
+runsolver version 3.4.1 (svn: 3018) Copyright (C) 2010-2013 Olivier ROUSSEL
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+NUMA information:
+  number of nodes: 8
+  memory of node 0: 63700 MiB (573 MiB free)
+  memory of node 1: 64504 MiB (58495 MiB free)
+  memory of node 2: 64461 MiB (63217 MiB free)
+  memory of node 3: 64504 MiB (62478 MiB free)
+  memory of node 4: 64504 MiB (57247 MiB free)
+  memory of node 5: 64504 MiB (63129 MiB free)
+  memory of node 6: 64504 MiB (56417 MiB free)
+  memory of node 7: 64491 MiB (57189 MiB free)
+  node distances:
+     10  12  12  12  21  21  21  21
+     12  10  12  12  21  21  21  21
+     12  12  10  12  21  21  21  21
+     12  12  12  10  21  21  21  21
+     21  21  21  21  10  12  12  12
+     21  21  21  21  12  10  12  12
+     21  21  21  21  12  12  10  12
+     21  21  21  21  12  12  12  10
+
+command line: /usr/local/bin/runsolver -C 1800 -W 1800 -R 64000 -w /results/model_155__pyboolnet__both.watcher -v /results/model_155__pyboolnet__both.var -o /results/model_155__pyboolnet__both.solver.log python -u /opt/compute_cyclefree_basin.py /bench/BBM/model_155.bnet /bench/BBM/model_155_01.csv --update asynchronous --reduction both 
+
+running on 24 cores: 21-31,36,133-139,144-148
+
+Enforcing CPUTime limit (soft limit, will send SIGTERM then SIGKILL): 1800 seconds
+Enforcing CPUTime limit (hard limit, will send SIGXCPU): 1830 seconds
+Enforcing wall clock limit (soft limit, will send SIGTERM then SIGKILL): 1800 seconds
+Enforcing RSS+Swap limit (soft limit, will send SIGTERM then SIGKILL): 65536000 KiB
+Linux 4.18.0-553.159.1.el8_10.x86_64
+solver pid=4068333, runsolver pid=4068304
+Current StackSize limit: 18014398509481983 KiB
+
+
+[startup+0.101008 s]*
+/proc/loadavg: 39.58 42.72 40.73 37/2945 4068334
+/proc/meminfo: memFree=428773888/527542240 swapFree=32139952/33554428
+[pid=4068333] ppid=4068304 vsize=18152 memory=14604 CPUtime=0.08 cores=21-36,133-148
+/proc/4068333/stat : 4068333 (python) R 4068304 4068333 4068244 0 -1 4194304 2501 0 83 0 6 2 0 0 20 0 1 0 454721448 18587648 3651 75497472000 94062447214592 94062447219025 140736488586416 0 0 0 0 16781312 2 0 0 0 17 147 0 0 10 0 0 94062447230384 94062447231000 94062479020032 140736488594345 140736488594480 140736488594480 140736488595426 0
+/proc/4068333/statm: 4538 3651 1377 2 0 2675 0
+Current children cumulated CPU time: 0.08 s
+Current children cumulated vsize: 18152 KiB
+Current children cumulated memory: 14604 KiB
+
+[startup+0.307495 s]*
+/proc/loadavg: 39.58 42.72 40.73 37/2945 4068334
+/proc/meminfo: memFree=428714764/527542240 swapFree=32139952/33554428
+[pid=4068333] ppid=4068304 vsize=31908 memory=24236 CPUtime=0.17 cores=21-36,133-148
+/proc/4068333/stat : 4068333 (python) D 4068304 4068333 4068244 0 -1 4194304 4764 0 106 0 12 5 0 0 20 0 1 0 454721448 32673792 6059 75497472000 94062447214592 94062447219025 140736488586416 0 0 0 0 16781312 2 0 0 0 17 147 0 0 18 0 0 94062447230384 94062447231000 94062479020032 140736488594345 140736488594480 140736488594480 140736488595426 0
+/proc/4068333/statm: 7977 6059 1568 2 0 4896 0
+Current children cumulated CPU time: 0.17 s
+Current children cumulated vsize: 31908 KiB
+Current children cumulated memory: 24236 KiB
+
+[startup+0.507269 s]*
+/proc/loadavg: 39.58 42.72 40.73 45/2945 4068334
+/proc/meminfo: memFree=429060156/527542240 swapFree=32138416/33554428
+[pid=4068333] ppid=4068304 vsize=70592 memory=32700 CPUtime=0.23 cores=21-36,133-148
+/proc/4068333/stat : 4068333 (python) D 4068304 4068333 4068244 0 -1 4194304 6128 0 164 0 16 7 0 0 20 0 1 0 454721448 72286208 8175 75497472000 94062447214592 94062447219025 140736488586416 0 0 0 0 16781312 2 0 0 0 17 147 0 0 29 0 0 94062447230384 94062447231000 94062479020032 140736488594345 140736488594480 140736488594480 140736488595426 0
+/proc/4068333/statm: 17648 8175 2352 2 0 6508 0
+Current children cumulated CPU time: 0.23 s
+Current children cumulated vsize: 70592 KiB
+Current children cumulated memory: 32700 KiB
+
+[startup+0.707467 s]*
+/proc/loadavg: 39.58 42.72 40.73 40/2945 4068334
+/proc/meminfo: memFree=429116712/527542240 swapFree=32138416/33554428
+[pid=4068333] ppid=4068304 vsize=120696 memory=46408 CPUtime=0.3 cores=21-36,133-148
+/proc/4068333/stat : 4068333 (python) R 4068304 4068333 4068244 0 -1 4194304 8110 0 256 0 22 8 0 0 20 0 1 0 454721448 123592704 11602 75497472000 94062447214592 94062447219025 140736488586416 0 0 0 0 16781312 2 0 0 0 17 147 0 0 41 0 0 94062447230384 94062447231000 94062479020032 140736488594345 140736488594480 140736488594480 140736488595426 0
+/proc/4068333/statm: 30174 11602 3915 2 0 16569 0
+Current children cumulated CPU time: 0.3 s
+Current children cumulated vsize: 120696 KiB
+Current children cumulated memory: 46408 KiB
+
+[startup+1.50017 s]*
+/proc/loadavg: 39.58 42.72 40.73 37/2945 4068334
+/proc/meminfo: memFree=428954928/527542240 swapFree=32138416/33554428
+[pid=4068333] ppid=4068304 vsize=166784 memory=79588 CPUtime=0.84 cores=21-36,133-148
+/proc/4068333/stat : 4068333 (python) R 4068304 4068333 4068244 0 -1 4194304 13547 0 377 0 73 11 0 0 20 0 1 0 454721448 170786816 19897 75497472000 94062447214592 94062447219025 140736488586416 0 0 0 0 16781312 2 0 0 0 17 147 0 0 62 0 0 94062447230384 94062447231000 94062479020032 140736488594345 140736488594480 140736488594480 140736488595426 0
+/proc/4068333/statm: 41696 19897 5894 2 0 22806 0
+Current children cumulated CPU time: 0.84 s
+Current children cumulated vsize: 166784 KiB
+Current children cumulated memory: 79588 KiB
+
+[startup+3.10017 s]
+/proc/loadavg: 39.58 42.72 40.73 37/2945 4068334
+/proc/meminfo: memFree=428834804/527542240 swapFree=32138416/33554428
+[pid=4068333] ppid=4068304 vsize=167808 memory=80428 CPUtime=1.94 cores=21-36,133-148
+/proc/4068333/stat : 4068333 (python) S 4068304 4068333 4068244 0 -1 4194304 13718 272 379 4 174 11 9 0 20 0 1 0 454721448 171835392 20107 75497472000 94062447214592 94062447219025 140736488586416 0 0 0 0 16781312 2 1 0 0 17 147 0 0 62 0 0 94062447230384 94062447231000 94062479020032 140736488594345 140736488594480 140736488594480 140736488595426 0
+/proc/4068333/statm: 41952 20107 5911 2 0 23062 0
+Current children cumulated CPU time: 1.94 s
+Current children cumulated vsize: 167808 KiB
+Current children cumulated memory: 80428 KiB
+heavy processes:
+  %CPU=2981 pid=3699451 uid=65534 cmd=
+  %CPU=99 pid=3700233 uid=65534 cmd=checkMesh -case foam -constant -allTopology -allGeometry 
+  %CPU=99 pid=3798470 uid=65534 cmd=/opt/solver/kat_xcsp_solver /input/SameQueensKnights-b-20_c24.xml.lzma --cop-pipeline guarded-basic --cop-objective-cut direct-e
+
+[startup+4.78212 s]
+# the end of solver process 4068333 was just reported to runsolver
+# cumulated CPU time of all completed processes:  user=3.81057 s, system=0.138827 s
+
+Solver just ended.
+??? end of watcher thread
+Dumping a history of the last processes samples
+
+[startup+4.10023 s]
+/proc/loadavg: 39.58 42.72 40.73 38/2946 4068336
+/proc/meminfo: memFree=428675544/527542240 swapFree=32138416/33554428
+[pid=4068333] ppid=4068304 vsize=167808 memory=80428 CPUtime=1.94 cores=21-36,133-148
+/proc/4068333/stat : 4068333 (python) S 4068304 4068333 4068244 0 -1 4194304 13718 272 379 4 174 11 9 0 20 0 1 0 454721448 171835392 20107 75497472000 94062447214592 94062447219025 140736488586416 0 0 0 0 16781312 2 1 0 0 17 147 0 0 62 0 0 94062447230384 94062447231000 94062479020032 140736488594345 140736488594480 140736488594480 140736488595426 0
+/proc/4068333/statm: 41952 20107 5911 2 0 23062 0
+[pid=4068336] ppid=4068333 vsize=63596 memory=23236 CPUtime=1.3 cores=21-36,133-148
+/proc/4068336/stat : 4068336 (NuSMVa_linux64) R 4068333 4068333 4068244 0 -1 4194304 2853 0 72 0 130 0 0 0 20 0 1 0 454721721 65122304 5809 75497472000 4194304 7931321 140732167561472 0 0 0 0 0 512 0 0 0 17 28 0 0 5 0 0 10030016 10037704 14675968 140732167564071 140732167564209 140732167564209 140732167565222 0
+/proc/4068336/statm: 15899 5809 1683 913 0 4410 0
+Current children cumulated CPU time: 3.24 s
+Current children cumulated vsize: 231404 KiB
+Current children cumulated memory: 103664 KiB
+
+[startup+4.50022 s]
+/proc/loadavg: 39.58 42.72 40.73 38/2946 4068336
+/proc/meminfo: memFree=428675544/527542240 swapFree=32138416/33554428
+[pid=4068333] ppid=4068304 vsize=167808 memory=80428 CPUtime=1.94 cores=21-36,133-148
+/proc/4068333/stat : 4068333 (python) S 4068304 4068333 4068244 0 -1 4194304 13718 272 379 4 174 11 9 0 20 0 1 0 454721448 171835392 20107 75497472000 94062447214592 94062447219025 140736488586416 0 0 0 0 16781312 2 1 0 0 17 147 0 0 62 0 0 94062447230384 94062447231000 94062479020032 140736488594345 140736488594480 140736488594480 140736488595426 0
+/proc/4068333/statm: 41952 20107 5911 2 0 23062 0
+[pid=4068336] ppid=4068333 vsize=63756 memory=23236 CPUtime=1.7 cores=21-36,133-148
+/proc/4068336/stat : 4068336 (NuSMVa_linux64) R 4068333 4068333 4068244 0 -1 4194304 2885 0 72 0 170 0 0 0 20 0 1 0 454721721 65286144 5809 75497472000 4194304 7931321 140732167561472 0 0 0 0 0 512 0 0 0 17 28 0 0 5 0 0 10030016 10037704 14675968 140732167564071 140732167564209 140732167564209 140732167565222 0
+/proc/4068336/statm: 15939 5809 1683 913 0 4450 0
+Current children cumulated CPU time: 3.64 s
+Current children cumulated vsize: 231564 KiB
+Current children cumulated memory: 103664 KiB
+
+[startup+4.70022 s]
+/proc/loadavg: 39.58 42.72 40.73 38/2946 4068336
+/proc/meminfo: memFree=428675544/527542240 swapFree=32138416/33554428
+[pid=4068333] ppid=4068304 vsize=167808 memory=80428 CPUtime=3.85 cores=21-36,133-148
+/proc/4068333/stat : 4068333 (python) R 4068304 4068333 4068244 0 -1 4194304 13719 3175 379 78 174 11 199 1 20 0 1 0 454721448 171835392 20107 75497472000 94062447214592 94062447219025 140736488586416 0 0 0 0 16781312 0 0 0 0 17 33 0 0 62 0 0 94062447230384 94062447231000 94062479020032 140736488594345 140736488594480 140736488594480 140736488595426 0
+/proc/4068333/statm: 41952 20107 5911 2 0 23062 0
+Current children cumulated CPU time: 3.85 s
+Current children cumulated vsize: 167808 KiB
+Current children cumulated memory: 80428 KiB
+
+Child status: 0
+Real time (s): 4.78216
+CPU time (s): 3.9494
+CPU user time (s): 3.81057
+CPU system time (s): 0.138827
+CPU usage (%): 82.586
+Max. virtual memory (cumulated for all children) (KiB): 231564
+Max. memory (cumulated for all children) (KiB): 103664
+
+getrusage(RUSAGE_CHILDREN,...) data:
+user time used= 3.81057
+system time used= 0.138827
+maximum resident set size= 81264
+integral shared memory size= 0
+integral unshared data size= 0
+integral unshared stack size= 0
+page reclaims= 17421
+page faults= 464
+swaps= 0
+block input operations= 100216
+block output operations= 40
+messages sent= 0
+messages received= 0
+signals received= 0
+voluntary context switches= 10396
+involuntary context switches= 3
+
+
+# summary of solver processes directly reported to runsolver:
+#   pid: 4068333
+#   total CPU time (s): 3.9494
+#   total CPU user time (s): 3.81057
+#   total CPU system time (s): 0.138827
+
+??? end of timestamper thread
+runsolver used 0.284993 second user time and 0.886836 second system time
+
+The end

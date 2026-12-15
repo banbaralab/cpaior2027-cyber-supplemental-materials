@@ -1,0 +1,324 @@
+runsolver version 3.4.1 (svn: 3018) Copyright (C) 2010-2013 Olivier ROUSSEL
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+NUMA information:
+  number of nodes: 8
+  memory of node 0: 63700 MiB (54096 MiB free)
+  memory of node 1: 64504 MiB (61343 MiB free)
+  memory of node 2: 64461 MiB (60511 MiB free)
+  memory of node 3: 64504 MiB (60895 MiB free)
+  memory of node 4: 64504 MiB (61509 MiB free)
+  memory of node 5: 64504 MiB (54606 MiB free)
+  memory of node 6: 64504 MiB (54622 MiB free)
+  memory of node 7: 64491 MiB (61592 MiB free)
+  node distances:
+     10  12  12  12  21  21  21  21
+     12  10  12  12  21  21  21  21
+     12  12  10  12  21  21  21  21
+     12  12  12  10  21  21  21  21
+     21  21  21  21  10  12  12  12
+     21  21  21  21  12  10  12  12
+     21  21  21  21  12  12  10  12
+     21  21  21  21  12  12  12  10
+
+command line: /usr/local/bin/runsolver -C 1800 -W 1800 -R 64000 -w /results/model_059__pyboolnet__both.watcher -v /results/model_059__pyboolnet__both.var -o /results/model_059__pyboolnet__both.solver.log python -u /opt/compute_cyclefree_basin.py /bench/BBM/model_059.bnet /bench/BBM/model_059_01.csv --update asynchronous --reduction both 
+
+running on 16 cores: 64-67,72-75,94-97,206-209
+
+Enforcing CPUTime limit (soft limit, will send SIGTERM then SIGKILL): 1800 seconds
+Enforcing CPUTime limit (hard limit, will send SIGXCPU): 1830 seconds
+Enforcing wall clock limit (soft limit, will send SIGTERM then SIGKILL): 1800 seconds
+Enforcing RSS+Swap limit (soft limit, will send SIGTERM then SIGKILL): 65536000 KiB
+Linux 4.18.0-553.159.1.el8_10.x86_64
+Current StackSize limit: 18014398509481983 KiB
+
+solver pid=3912755, runsolver pid=3912726
+
+[startup+0.10007 s]*
+/proc/loadavg: 137.45 137.53 138.20 137/3167 3912756
+/proc/meminfo: memFree=480424680/527542260 swapFree=32369860/33554428
+[pid=3912755] ppid=3912726 vsize=18544 memory=15560 CPUtime=0.11 cores=64-75,94-97,176-187,206-209
+/proc/3912755/stat : 3912755 (python) D 3912726 3912755 3912666 0 -1 4194304 2780 0 89 0 9 2 0 0 20 0 1 0 504937256 18989056 3890 75497472000 93971097972736 93971097977169 140733075726768 0 0 0 0 16781312 2 0 0 0 17 97 0 0 10 0 0 93971097988528 93971097989144 93971123007488 140733075729321 140733075729456 140733075729456 140733075730402 0
+/proc/3912755/statm: 4636 3890 1392 2 0 2741 0
+Current children cumulated CPU time: 0.11 s
+Current children cumulated vsize: 18544 KiB
+Current children cumulated memory: 15560 KiB
+
+[startup+0.344165 s]*
+/proc/loadavg: 137.45 137.53 138.20 137/3167 3912756
+/proc/meminfo: memFree=480407028/527542260 swapFree=32369860/33554428
+[pid=3912755] ppid=3912726 vsize=32476 memory=28432 CPUtime=0.22 cores=64-75,94-97,176-187,206-209
+/proc/3912755/stat : 3912755 (python) R 3912726 3912755 3912666 0 -1 4194304 5157 0 157 0 16 6 0 0 20 0 1 0 504937256 33255424 7108 75497472000 93971097972736 93971097977169 140733075726768 0 0 0 0 16781312 2 0 0 0 17 97 0 0 18 0 0 93971097988528 93971097989144 93971123007488 140733075729321 140733075729456 140733075729456 140733075730402 0
+/proc/3912755/statm: 8119 7108 2315 2 0 4932 0
+Current children cumulated CPU time: 0.22 s
+Current children cumulated vsize: 32476 KiB
+Current children cumulated memory: 28432 KiB
+
+[startup+0.534764 s]*
+/proc/loadavg: 137.45 137.53 138.20 137/3167 3912756
+/proc/meminfo: memFree=480390040/527542260 swapFree=32369860/33554428
+[pid=3912755] ppid=3912726 vsize=114632 memory=40276 CPUtime=0.31 cores=64-75,94-97,176-187,206-209
+/proc/3912755/stat : 3912755 (python) S 3912726 3912755 3912666 0 -1 4194304 6917 0 231 0 22 9 0 0 20 0 1 0 504937256 117383168 10069 75497472000 93971097972736 93971097977169 140733075726768 0 0 0 0 16781312 2 1 0 0 17 97 0 0 27 0 0 93971097988528 93971097989144 93971123007488 140733075729321 140733075729456 140733075729456 140733075730402 0
+/proc/3912755/statm: 28658 10069 3548 2 0 15194 0
+Current children cumulated CPU time: 0.31 s
+Current children cumulated vsize: 114632 KiB
+Current children cumulated memory: 40276 KiB
+
+[startup+0.7271 s]*
+/proc/loadavg: 137.45 137.53 138.20 138/3167 3912756
+/proc/meminfo: memFree=480370284/527542260 swapFree=32369860/33554428
+[pid=3912755] ppid=3912726 vsize=130544 memory=50728 CPUtime=0.4 cores=64-75,94-97,176-187,206-209
+/proc/3912755/stat : 3912755 (python) R 3912726 3912755 3912666 0 -1 4194304 8677 0 301 0 30 10 0 0 20 0 1 0 504937256 133677056 12682 75497472000 93971097972736 93971097977169 140733075726768 0 0 0 0 16781312 2 0 0 0 17 97 0 0 36 0 0 93971097988528 93971097989144 93971123007488 140733075729321 140733075729456 140733075729456 140733075730402 0
+/proc/3912755/statm: 32636 12682 4503 2 0 16984 0
+Current children cumulated CPU time: 0.4 s
+Current children cumulated vsize: 130544 KiB
+Current children cumulated memory: 50728 KiB
+
+[startup+1.50017 s]*
+/proc/loadavg: 137.45 137.53 138.20 137/3168 3912758
+/proc/meminfo: memFree=480322540/527542260 swapFree=32369860/33554428
+[pid=3912755] ppid=3912726 vsize=166768 memory=77168 CPUtime=0.8 cores=64-75,94-97,176-187,206-209
+/proc/3912755/stat : 3912755 (python) S 3912726 3912755 3912666 0 -1 4194304 13440 144 379 4 67 12 1 0 20 0 1 0 504937256 170770432 19292 75497472000 93971097972736 93971097977169 140733075726768 0 0 0 0 16781312 2 1 0 0 17 71 0 0 49 0 0 93971097988528 93971097989144 93971123007488 140733075729321 140733075729456 140733075729456 140733075730402 0
+/proc/3912755/statm: 41692 19292 5873 2 0 22802 0
+[pid=3912758] ppid=3912755 vsize=60320 memory=19780 CPUtime=0.09 cores=64-75,94-97,176-187,206-209
+/proc/3912758/stat : 3912758 (NuSMVa_linux64) R 3912755 3912755 3912666 0 -1 4194304 2014 0 72 0 9 0 0 0 20 0 1 0 504937401 61767680 4945 75497472000 4194304 7931321 140726911645776 0 0 0 0 0 512 0 0 0 17 73 0 0 4 0 0 10030016 10037704 28418048 140726911650599 140726911650737 140726911650737 140726911651750 0
+/proc/3912758/statm: 15080 4945 1682 913 0 3591 0
+Current children cumulated CPU time: 0.89 s
+Current children cumulated vsize: 227088 KiB
+Current children cumulated memory: 96948 KiB
+
+[startup+3.10023 s]
+/proc/loadavg: 137.33 137.51 138.19 137/3168 3912759
+/proc/meminfo: memFree=480306280/527542260 swapFree=32369860/33554428
+[pid=3912755] ppid=3912726 vsize=166768 memory=77168 CPUtime=0.8 cores=64-75,94-97,176-187,206-209
+/proc/3912755/stat : 3912755 (python) S 3912726 3912755 3912666 0 -1 4194304 13440 144 379 4 67 12 1 0 20 0 1 0 504937256 170770432 19292 75497472000 93971097972736 93971097977169 140733075726768 0 0 0 0 16781312 2 1 0 0 17 71 0 0 49 0 0 93971097988528 93971097989144 93971123007488 140733075729321 140733075729456 140733075729456 140733075730402 0
+/proc/3912755/statm: 41692 19292 5873 2 0 22802 0
+[pid=3912758] ppid=3912755 vsize=65708 memory=25244 CPUtime=1.58 cores=64-75,94-97,176-187,206-209
+/proc/3912758/stat : 3912758 (NuSMVa_linux64) R 3912755 3912755 3912666 0 -1 4194304 3369 0 72 0 158 0 0 0 20 0 1 0 504937401 67284992 6311 75497472000 4194304 7931321 140726911645776 0 0 0 0 0 512 0 0 0 17 73 0 0 4 0 0 10030016 10037704 28418048 140726911650599 140726911650737 140726911650737 140726911651750 0
+/proc/3912758/statm: 16427 6311 1683 913 0 4938 0
+Current children cumulated CPU time: 2.38 s
+Current children cumulated vsize: 232476 KiB
+Current children cumulated memory: 102412 KiB
+heavy processes:
+  %CPU=238 pid=703600 uid=65534 cmd=
+  %CPU=99 pid=2691250 uid=65534 cmd=/home/b/b38330/245AB-3Hepore3.5-4.2K/./a.out 
+  %CPU=99 pid=2691269 uid=65534 cmd=/home/b/b38330/245AB-3Hepore3.5-9.0K/./a.out 
+  %CPU=99 pid=2691321 uid=65534 cmd=/home/b/b38330/245AB-3Hepore3.5-3.2K/./a.out 
+  %CPU=99 pid=2691355 uid=65534 cmd=/home/b/b38330/245AB-3Hepore3.5-4.0K/./a.out 
+  %CPU=99 pid=2691394 uid=65534 cmd=/home/b/b38330/245AB-3Hepore3.5-6.0K/./a.out 
+  %CPU=198 pid=3691031 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691032 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691034 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691035 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691036 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691037 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691038 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691039 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691040 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691041 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691042 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691043 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691044 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691045 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691046 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691047 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691048 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691049 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691050 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691051 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691052 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691053 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691054 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691055 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691056 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691057 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691058 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691059 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691060 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691061 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691062 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691063 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691064 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691065 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691066 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691067 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691068 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691069 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691070 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691071 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691072 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691073 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691074 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691075 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691076 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691077 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691078 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691079 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691080 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691081 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691082 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691083 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691084 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691085 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691086 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691087 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691088 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691089 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691090 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691091 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691092 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691093 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691094 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+  %CPU=198 pid=3691095 uid=65534 cmd=/opt/system/app/gromacs/2022.4/gnu-12.2.0-impi-2022.3_dp_mpi/bin/gmx_mpi_d mdrun -deffnm ProRun_makukannwa_15_1_40 -s /LARGE0/gr
+
+[startup+6.30031 s]
+/proc/loadavg: 137.33 137.51 138.19 136/3168 3912759
+/proc/meminfo: memFree=480286680/527542260 swapFree=32369860/33554428
+[pid=3912755] ppid=3912726 vsize=166768 memory=77168 CPUtime=0.8 cores=64-75,94-97,176-187,206-209
+/proc/3912755/stat : 3912755 (python) S 3912726 3912755 3912666 0 -1 4194304 13440 144 379 4 67 12 1 0 20 0 1 0 504937256 170770432 19292 75497472000 93971097972736 93971097977169 140733075726768 0 0 0 0 16781312 2 1 0 0 17 71 0 0 49 0 0 93971097988528 93971097989144 93971123007488 140733075729321 140733075729456 140733075729456 140733075730402 0
+/proc/3912755/statm: 41692 19292 5873 2 0 22802 0
+[pid=3912758] ppid=3912755 vsize=86360 memory=45816 CPUtime=4.76 cores=64-75,94-97,176-187,206-209
+/proc/3912758/stat : 3912758 (NuSMVa_linux64) R 3912755 3912755 3912666 0 -1 4194304 6988 0 72 0 475 1 0 0 20 0 1 0 504937401 88432640 11454 75497472000 4194304 7931321 140726911645776 0 0 0 0 0 512 0 0 0 17 73 0 0 4 0 0 10030016 10037704 28418048 140726911650599 140726911650737 140726911650737 140726911651750 0
+/proc/3912758/statm: 21590 11454 1683 913 0 10101 0
+Current children cumulated CPU time: 5.56 s
+Current children cumulated vsize: 253128 KiB
+Current children cumulated memory: 122984 KiB
+
+[startup+12.8057 s]
+/proc/loadavg: 137.20 137.47 138.17 137/3166 3912759
+/proc/meminfo: memFree=480278324/527542260 swapFree=32369860/33554428
+[pid=3912755] ppid=3912726 vsize=166768 memory=77168 CPUtime=0.8 cores=64-75,94-97,176-187,206-209
+/proc/3912755/stat : 3912755 (python) S 3912726 3912755 3912666 0 -1 4194304 13440 144 379 4 67 12 1 0 20 0 1 0 504937256 170770432 19292 75497472000 93971097972736 93971097977169 140733075726768 0 0 0 0 16781312 2 1 0 0 17 71 0 0 49 0 0 93971097988528 93971097989144 93971123007488 140733075729321 140733075729456 140733075729456 140733075730402 0
+/proc/3912755/statm: 41692 19292 5873 2 0 22802 0
+[pid=3912758] ppid=3912755 vsize=94932 memory=54528 CPUtime=11.24 cores=64-75,94-97,176-187,206-209
+/proc/3912758/stat : 3912758 (NuSMVa_linux64) R 3912755 3912755 3912666 0 -1 4194304 9131 0 72 0 1122 2 0 0 20 0 1 0 504937401 97210368 13632 75497472000 4194304 7931321 140726911645776 0 0 0 0 0 512 0 0 0 17 73 0 0 4 0 0 10030016 10037704 28418048 140726911650599 140726911650737 140726911650737 140726911651750 0
+/proc/3912758/statm: 23733 13632 1683 913 0 12244 0
+Current children cumulated CPU time: 12.04 s
+Current children cumulated vsize: 261700 KiB
+Current children cumulated memory: 131696 KiB
+
+[startup+19.6395 s]
+# the end of solver process 3912755 was just reported to runsolver
+# cumulated CPU time of all completed processes:  user=18.7011 s, system=0.166925 s
+
+Solver just ended.
+??? end of watcher thread
+Dumping a history of the last processes samples
+
+[startup+14.6003 s]
+/proc/loadavg: 137.20 137.47 138.17 136/3166 3912759
+/proc/meminfo: memFree=480277676/527542260 swapFree=32369860/33554428
+[pid=3912755] ppid=3912726 vsize=166768 memory=77168 CPUtime=0.8 cores=64-75,94-97,176-187,206-209
+/proc/3912755/stat : 3912755 (python) S 3912726 3912755 3912666 0 -1 4194304 13440 144 379 4 67 12 1 0 20 0 1 0 504937256 170770432 19292 75497472000 93971097972736 93971097977169 140733075726768 0 0 0 0 16781312 2 1 0 0 17 71 0 0 49 0 0 93971097988528 93971097989144 93971123007488 140733075729321 140733075729456 140733075729456 140733075730402 0
+/proc/3912755/statm: 41692 19292 5873 2 0 22802 0
+[pid=3912758] ppid=3912755 vsize=96724 memory=56376 CPUtime=13.03 cores=64-75,94-97,176-187,206-209
+/proc/3912758/stat : 3912758 (NuSMVa_linux64) R 3912755 3912755 3912666 0 -1 4194304 9611 0 72 0 1301 2 0 0 20 0 1 0 504937401 99045376 14094 75497472000 4194304 7931321 140726911645776 0 0 0 0 0 512 0 0 0 17 73 0 0 4 0 0 10030016 10037704 28418048 140726911650599 140726911650737 140726911650737 140726911651750 0
+/proc/3912758/statm: 24181 14094 1683 913 0 12692 0
+Current children cumulated CPU time: 13.83 s
+Current children cumulated vsize: 263492 KiB
+Current children cumulated memory: 133544 KiB
+
+[startup+16.4002 s]
+/proc/loadavg: 137.20 137.47 138.17 138/3166 3912759
+/proc/meminfo: memFree=480277408/527542260 swapFree=32369860/33554428
+[pid=3912755] ppid=3912726 vsize=166768 memory=77168 CPUtime=0.8 cores=64-75,94-97,176-187,206-209
+/proc/3912755/stat : 3912755 (python) S 3912726 3912755 3912666 0 -1 4194304 13440 144 379 4 67 12 1 0 20 0 1 0 504937256 170770432 19292 75497472000 93971097972736 93971097977169 140733075726768 0 0 0 0 16781312 2 1 0 0 17 71 0 0 49 0 0 93971097988528 93971097989144 93971123007488 140733075729321 140733075729456 140733075729456 140733075730402 0
+/proc/3912755/statm: 41692 19292 5873 2 0 22802 0
+[pid=3912758] ppid=3912755 vsize=97044 memory=56640 CPUtime=14.82 cores=64-75,94-97,176-187,206-209
+/proc/3912758/stat : 3912758 (NuSMVa_linux64) R 3912755 3912755 3912666 0 -1 4194304 9659 0 72 0 1480 2 0 0 20 0 1 0 504937401 99373056 14160 75497472000 4194304 7931321 140726911645776 0 0 0 0 0 512 0 0 0 17 73 0 0 4 0 0 10030016 10037704 28418048 140726911650599 140726911650737 140726911650737 140726911651750 0
+/proc/3912758/statm: 24261 14160 1683 913 0 12772 0
+Current children cumulated CPU time: 15.62 s
+Current children cumulated vsize: 263812 KiB
+Current children cumulated memory: 133808 KiB
+
+[startup+18.1002 s]*
+/proc/loadavg: 137.10 137.45 138.16 137/3166 3912759
+/proc/meminfo: memFree=480277632/527542260 swapFree=32369860/33554428
+[pid=3912755] ppid=3912726 vsize=166768 memory=77168 CPUtime=0.8 cores=64-75,94-97,176-187,206-209
+/proc/3912755/stat : 3912755 (python) S 3912726 3912755 3912666 0 -1 4194304 13440 144 379 4 67 12 1 0 20 0 1 0 504937256 170770432 19292 75497472000 93971097972736 93971097977169 140733075726768 0 0 0 0 16781312 2 1 0 0 17 71 0 0 49 0 0 93971097988528 93971097989144 93971123007488 140733075729321 140733075729456 140733075729456 140733075730402 0
+/proc/3912755/statm: 41692 19292 5873 2 0 22802 0
+[pid=3912758] ppid=3912755 vsize=97044 memory=56640 CPUtime=16.61 cores=64-75,94-97,176-187,206-209
+/proc/3912758/stat : 3912758 (NuSMVa_linux64) R 3912755 3912755 3912666 0 -1 4194304 9659 0 72 0 1659 2 0 0 20 0 1 0 504937401 99373056 14160 75497472000 4194304 7931321 140726911645776 0 0 0 0 0 512 0 0 0 17 73 0 0 4 0 0 10030016 10037704 28418048 140726911650599 140726911650737 140726911650737 140726911651750 0
+/proc/3912758/statm: 24261 14160 1683 913 0 12772 0
+Current children cumulated CPU time: 17.41 s
+Current children cumulated vsize: 263812 KiB
+Current children cumulated memory: 133808 KiB
+
+[startup+19.0004 s]
+/proc/loadavg: 137.10 137.45 138.16 137/3166 3912759
+/proc/meminfo: memFree=480277632/527542260 swapFree=32369860/33554428
+[pid=3912755] ppid=3912726 vsize=166768 memory=77168 CPUtime=0.8 cores=64-75,94-97,176-187,206-209
+/proc/3912755/stat : 3912755 (python) S 3912726 3912755 3912666 0 -1 4194304 13440 144 379 4 67 12 1 0 20 0 1 0 504937256 170770432 19292 75497472000 93971097972736 93971097977169 140733075726768 0 0 0 0 16781312 2 1 0 0 17 71 0 0 49 0 0 93971097988528 93971097989144 93971123007488 140733075729321 140733075729456 140733075729456 140733075730402 0
+/proc/3912755/statm: 41692 19292 5873 2 0 22802 0
+[pid=3912758] ppid=3912755 vsize=97044 memory=56640 CPUtime=17.4 cores=64-75,94-97,176-187,206-209
+/proc/3912758/stat : 3912758 (NuSMVa_linux64) R 3912755 3912755 3912666 0 -1 4194304 9659 0 72 0 1738 2 0 0 20 0 1 0 504937401 99373056 14160 75497472000 4194304 7931321 140726911645776 0 0 0 0 0 512 0 0 0 17 73 0 0 4 0 0 10030016 10037704 28418048 140726911650599 140726911650737 140726911650737 140726911651750 0
+/proc/3912758/statm: 24261 14160 1683 913 0 12772 0
+Current children cumulated CPU time: 18.2 s
+Current children cumulated vsize: 263812 KiB
+Current children cumulated memory: 133808 KiB
+
+[startup+19.5003 s]
+/proc/loadavg: 137.10 137.45 138.16 151/3166 3912759
+/proc/meminfo: memFree=480277560/527542260 swapFree=32369860/33554428
+[pid=3912755] ppid=3912726 vsize=166768 memory=77168 CPUtime=0.8 cores=64-75,94-97,176-187,206-209
+/proc/3912755/stat : 3912755 (python) S 3912726 3912755 3912666 0 -1 4194304 13440 144 379 4 67 12 1 0 20 0 1 0 504937256 170770432 19292 75497472000 93971097972736 93971097977169 140733075726768 0 0 0 0 16781312 2 1 0 0 17 71 0 0 49 0 0 93971097988528 93971097989144 93971123007488 140733075729321 140733075729456 140733075729456 140733075730402 0
+/proc/3912755/statm: 41692 19292 5873 2 0 22802 0
+[pid=3912758] ppid=3912755 vsize=97044 memory=56640 CPUtime=17.9 cores=64-75,94-97,176-187,206-209
+/proc/3912758/stat : 3912758 (NuSMVa_linux64) R 3912755 3912755 3912666 0 -1 4194304 9668 0 72 0 1788 2 0 0 20 0 1 0 504937401 99373056 14160 75497472000 4194304 7931321 140726911645776 0 0 0 0 0 512 0 0 0 17 73 0 0 4 0 0 10030016 10037704 28418048 140726911650599 140726911650737 140726911650737 140726911651750 0
+/proc/3912758/statm: 24261 14160 1683 913 0 12772 0
+Current children cumulated CPU time: 18.7 s
+Current children cumulated vsize: 263812 KiB
+Current children cumulated memory: 133808 KiB
+
+[startup+19.6002 s]
+/proc/loadavg: 137.10 137.45 138.16 151/3166 3912759
+/proc/meminfo: memFree=480277560/527542260 swapFree=32369860/33554428
+[pid=3912755] ppid=3912726 vsize=166768 memory=77168 CPUtime=18.8 cores=64-75,94-97,176-187,206-209
+/proc/3912755/stat : 3912755 (python) R 3912726 3912755 3912666 0 -1 4194304 13444 9821 379 78 73 12 1793 2 20 0 1 0 504937256 170770432 19292 75497472000 93971097972736 93971097977169 140733075726768 0 0 0 0 16781312 0 0 0 0 17 71 0 0 49 0 0 93971097988528 93971097989144 93971123007488 140733075729321 140733075729456 140733075729456 140733075730402 0
+/proc/3912755/statm: 41692 19292 5873 2 0 22802 0
+Current children cumulated CPU time: 18.8 s
+Current children cumulated vsize: 166768 KiB
+Current children cumulated memory: 77168 KiB
+
+Child status: 0
+Real time (s): 19.6396
+CPU time (s): 18.868
+CPU user time (s): 18.7011
+CPU system time (s): 0.166925
+CPU usage (%): 96.0713
+Max. virtual memory (cumulated for all children) (KiB): 263812
+Max. memory (cumulated for all children) (KiB): 133808
+
+getrusage(RUSAGE_CHILDREN,...) data:
+user time used= 18.7011
+system time used= 0.166925
+maximum resident set size= 78044
+integral shared memory size= 0
+integral unshared data size= 0
+integral unshared stack size= 0
+page reclaims= 23814
+page faults= 464
+swaps= 0
+block input operations= 100160
+block output operations= 64
+messages sent= 0
+messages received= 0
+signals received= 0
+voluntary context switches= 10407
+involuntary context switches= 25
+
+
+# summary of solver processes directly reported to runsolver:
+#   pid: 3912755
+#   total CPU time (s): 18.868
+#   total CPU user time (s): 18.7011
+#   total CPU system time (s): 0.166925
+
+??? end of timestamper thread
+runsolver used 0.670622 second user time and 2.11213 second system time
+
+The end

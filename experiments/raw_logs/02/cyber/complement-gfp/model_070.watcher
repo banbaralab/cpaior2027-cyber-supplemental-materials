@@ -1,0 +1,186 @@
+runsolver version 3.4.1 (svn: 3018) Copyright (C) 2010-2013 Olivier ROUSSEL
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+NUMA information:
+  number of nodes: 8
+  memory of node 0: 63700 MiB (17832 MiB free)
+  memory of node 1: 64504 MiB (30492 MiB free)
+  memory of node 2: 64504 MiB (55306 MiB free)
+  memory of node 3: 64461 MiB (51405 MiB free)
+  memory of node 4: 64504 MiB (33039 MiB free)
+  memory of node 5: 64504 MiB (33590 MiB free)
+  memory of node 6: 64504 MiB (43300 MiB free)
+  memory of node 7: 64491 MiB (44952 MiB free)
+  node distances:
+     10  12  12  12  21  21  21  21
+     12  10  12  12  21  21  21  21
+     12  12  10  12  21  21  21  21
+     12  12  12  10  21  21  21  21
+     21  21  21  21  10  12  12  12
+     21  21  21  21  12  10  12  12
+     21  21  21  21  12  12  10  12
+     21  21  21  21  12  12  12  10
+
+command line: /usr/local/bin/runsolver -C 1800 -W 1800 -R 64000 -w /results/model_070__02__enable-dual-gfp.watcher -v /results/model_070__02__enable-dual-gfp.var -o /results/model_070__02__enable-dual-gfp.solver.log cyber -basin12 /benchmarks/BBM/model_070_02.csv --basin12-all-off --basin12-enable dual-gfp --basin12-order dependency /benchmarks/BBM/model_070.bnet 
+
+running on 27 cores: 1,4-6,11-12,23-27,50,52-53,55,59,124,135-139,162,164-165,167,171
+
+Enforcing CPUTime limit (soft limit, will send SIGTERM then SIGKILL): 1800 seconds
+Enforcing CPUTime limit (hard limit, will send SIGXCPU): 1830 seconds
+Enforcing wall clock limit (soft limit, will send SIGTERM then SIGKILL): 1800 seconds
+Enforcing RSS+Swap limit (soft limit, will send SIGTERM then SIGKILL): 65536000 KiB
+Linux 4.18.0-553.190.1.el8_10.x86_64
+Current StackSize limit: 18014398509481983 KiB
+
+solver pid=1909097, runsolver pid=1909068
+
+[startup+0.100121 s]*
+/proc/loadavg: 60.91 63.39 59.83 59/3685 1909098
+/proc/meminfo: memFree=317480440/527542236 swapFree=33548540/33554428
+[pid=1909097] ppid=1909068 vsize=5716 memory=3844 CPUtime=0.2 cores=1,4-6,11-12,23-27,50,52-53,55,59,113,116-118,123-124,135-139,162,164-165,167,171
+/proc/1909097/stat : 1909097 (cyber) R 1909068 1909097 1909005 0 -1 4194304 5383 0 10 0 20 0 0 0 20 0 1 0 52067864 5853184 961 75497472000 94088311390208 94088312067261 140736086391648 0 0 0 0 4096 1088 0 0 0 17 6 0 0 0 0 0 94088312166472 94088312184928 94088331886592 140736086395985 140736086396135 140736086396135 140736086396899 0
+/proc/1909097/statm: 1429 961 604 166 0 456 0
+Current children cumulated CPU time: 0.2 s
+Current children cumulated vsize: 5716 KiB
+Current children cumulated memory: 3844 KiB
+
+[startup+0.320857 s]*
+/proc/loadavg: 60.91 63.39 59.83 60/3685 1909098
+/proc/meminfo: memFree=317444912/527542236 swapFree=33548540/33554428
+[pid=1909097] ppid=1909068 vsize=6836 memory=5016 CPUtime=0.42 cores=1,4-6,11-12,23-27,50,52-53,55,59,113,116-118,123-124,135-139,162,164-165,167,171
+/proc/1909097/stat : 1909097 (cyber) R 1909068 1909097 1909005 0 -1 4194304 9249 0 10 0 41 1 0 0 20 0 1 0 52067864 7000064 1254 75497472000 94088311390208 94088312067261 140736086391648 0 0 0 0 4096 1088 0 0 0 17 6 0 0 0 0 0 94088312166472 94088312184928 94088331886592 140736086395985 140736086396135 140736086396135 140736086396899 0
+/proc/1909097/statm: 1709 1254 604 166 0 736 0
+Current children cumulated CPU time: 0.42 s
+Current children cumulated vsize: 6836 KiB
+Current children cumulated memory: 5016 KiB
+
+[startup+0.5199 s]*
+/proc/loadavg: 61.32 63.43 59.87 60/3685 1909098
+/proc/meminfo: memFree=317359244/527542236 swapFree=33548540/33554428
+[pid=1909097] ppid=1909068 vsize=8996 memory=7272 CPUtime=0.62 cores=1,4-6,11-12,23-27,50,52-53,55,59,113,116-118,123-124,135-139,162,164-165,167,171
+/proc/1909097/stat : 1909097 (cyber) R 1909068 1909097 1909005 0 -1 4194304 12743 0 10 0 61 1 0 0 20 0 1 0 52067864 9211904 1818 75497472000 94088311390208 94088312067261 140736086391648 0 0 0 0 4096 1088 0 0 0 17 4 0 0 0 0 0 94088312166472 94088312184928 94088331886592 140736086395985 140736086396135 140736086396135 140736086396899 0
+/proc/1909097/statm: 2249 1818 604 166 0 1276 0
+Current children cumulated CPU time: 0.62 s
+Current children cumulated vsize: 8996 KiB
+Current children cumulated memory: 7272 KiB
+
+[startup+0.718754 s]*
+/proc/loadavg: 61.32 63.43 59.87 59/3685 1909098
+/proc/meminfo: memFree=317339776/527542236 swapFree=33548540/33554428
+[pid=1909097] ppid=1909068 vsize=6236 memory=4304 CPUtime=0.82 cores=1,4-6,11-12,23-27,50,52-53,55,59,113,116-118,123-124,135-139,162,164-165,167,171
+/proc/1909097/stat : 1909097 (cyber) R 1909068 1909097 1909005 0 -1 4194304 15580 0 10 0 80 2 0 0 20 0 1 0 52067864 6385664 1076 75497472000 94088311390208 94088312067261 140736086391648 0 0 0 0 4096 1088 0 0 0 17 4 0 0 0 0 0 94088312166472 94088312184928 94088331886592 140736086395985 140736086396135 140736086396135 140736086396899 0
+/proc/1909097/statm: 1559 1076 604 166 0 586 0
+Current children cumulated CPU time: 0.82 s
+Current children cumulated vsize: 6236 KiB
+Current children cumulated memory: 4304 KiB
+
+[startup+1.50029 s]*
+/proc/loadavg: 61.32 63.43 59.87 55/3685 1909098
+/proc/meminfo: memFree=317165956/527542236 swapFree=33548540/33554428
+[pid=1909097] ppid=1909068 vsize=7448 memory=5572 CPUtime=1.6 cores=1,4-6,11-12,23-27,50,52-53,55,59,113,116-118,123-124,135-139,162,164-165,167,171
+/proc/1909097/stat : 1909097 (cyber) R 1909068 1909097 1909005 0 -1 4194304 21446 0 10 0 157 3 0 0 20 0 1 0 52067864 7626752 1393 75497472000 94088311390208 94088312067261 140736086391648 0 0 0 0 4096 1088 0 0 0 17 118 0 0 0 0 0 94088312166472 94088312184928 94088331886592 140736086395985 140736086396135 140736086396135 140736086396899 0
+/proc/1909097/statm: 1862 1393 604 166 0 889 0
+Current children cumulated CPU time: 1.6 s
+Current children cumulated vsize: 7448 KiB
+Current children cumulated memory: 5572 KiB
+
+[startup+3.10027 s]
+/proc/loadavg: 61.32 63.43 59.87 56/3685 1909098
+/proc/meminfo: memFree=316788012/527542236 swapFree=33548540/33554428
+[pid=1909097] ppid=1909068 vsize=9144 memory=7428 CPUtime=3.06 cores=1,4-6,11-12,23-27,50,52-53,55,59,113,116-118,123-124,135-139,162,164-165,167,171
+/proc/1909097/stat : 1909097 (cyber) R 1909068 1909097 1909005 0 -1 4194304 45969 0 10 0 299 7 0 0 20 0 1 0 52067864 9363456 1857 75497472000 94088311390208 94088312067261 140736086391648 0 0 0 0 4096 1088 0 0 0 17 5 0 0 0 0 0 94088312166472 94088312184928 94088331886592 140736086395985 140736086396135 140736086396135 140736086396899 0
+/proc/1909097/statm: 2286 1857 604 166 0 1313 0
+Current children cumulated CPU time: 3.06 s
+Current children cumulated vsize: 9144 KiB
+Current children cumulated memory: 7428 KiB
+
+[startup+6.20787 s]
+# the end of solver process 1909097 was just reported to runsolver
+# cumulated CPU time of all completed processes:  user=6.05074 s, system=0.137267 s
+
+Solver just ended.
+??? end of watcher thread
+Dumping a history of the last processes samples
+
+[startup+4.00035 s]
+/proc/loadavg: 61.32 63.43 59.87 59/3685 1909098
+/proc/meminfo: memFree=316709220/527542236 swapFree=33548540/33554428
+[pid=1909097] ppid=1909068 vsize=8408 memory=6364 CPUtime=3.96 cores=1,4-6,11-12,23-27,50,52-53,55,59,113,116-118,123-124,135-139,162,164-165,167,171
+/proc/1909097/stat : 1909097 (cyber) R 1909068 1909097 1909005 0 -1 4194304 53802 0 10 0 388 8 0 0 20 0 1 0 52067864 8609792 1591 75497472000 94088311390208 94088312067261 140736086391648 0 0 0 0 4096 1088 0 0 0 17 1 0 0 0 0 0 94088312166472 94088312184928 94088331886592 140736086395985 140736086396135 140736086396135 140736086396899 0
+/proc/1909097/statm: 2102 1591 604 166 0 1129 0
+Current children cumulated CPU time: 3.96 s
+Current children cumulated vsize: 8408 KiB
+Current children cumulated memory: 6364 KiB
+
+[startup+4.80026 s]*
+/proc/loadavg: 61.32 63.43 59.87 57/3685 1909098
+/proc/meminfo: memFree=316490380/527542236 swapFree=33548540/33554428
+[pid=1909097] ppid=1909068 vsize=9176 memory=7420 CPUtime=4.88 cores=1,4-6,11-12,23-27,50,52-53,55,59,113,116-118,123-124,135-139,162,164-165,167,171
+/proc/1909097/stat : 1909097 (cyber) R 1909068 1909097 1909005 0 -1 4194304 58877 0 10 0 478 10 0 0 20 0 1 0 52067864 9396224 1855 75497472000 94088311390208 94088312067261 140736086391648 0 0 0 0 4096 1088 0 0 0 17 1 0 0 0 0 0 94088312166472 94088312184928 94088331886592 140736086395985 140736086396135 140736086396135 140736086396899 0
+/proc/1909097/statm: 2294 1855 604 166 0 1321 0
+Current children cumulated CPU time: 4.88 s
+Current children cumulated vsize: 9176 KiB
+Current children cumulated memory: 7420 KiB
+
+[startup+5.70026 s]
+/proc/loadavg: 61.32 63.43 59.87 57/3685 1909098
+/proc/meminfo: memFree=316490380/527542236 swapFree=33548540/33554428
+[pid=1909097] ppid=1909068 vsize=8792 memory=6892 CPUtime=5.65 cores=1,4-6,11-12,23-27,50,52-53,55,59,113,116-118,123-124,135-139,162,164-165,167,171
+/proc/1909097/stat : 1909097 (cyber) R 1909068 1909097 1909005 0 -1 4194304 61075 0 10 0 555 10 0 0 20 0 1 0 52067864 9003008 1723 75497472000 94088311390208 94088312067261 140736086391648 0 0 0 0 4096 1088 0 0 0 17 6 0 0 0 0 0 94088312166472 94088312184928 94088331886592 140736086395985 140736086396135 140736086396135 140736086396899 0
+/proc/1909097/statm: 2198 1723 604 166 0 1225 0
+Current children cumulated CPU time: 5.65 s
+Current children cumulated vsize: 8792 KiB
+Current children cumulated memory: 6892 KiB
+
+[startup+6.2002 s]
+/proc/loadavg: 61.14 63.36 59.86 57/3685 1909098
+/proc/meminfo: memFree=316255784/527542236 swapFree=33548540/33554428
+[pid=1909097] ppid=1909068 vsize=7064 memory=5308 CPUtime=6.16 cores=1,4-6,11-12,23-27,50,52-53,55,59,113,116-118,123-124,135-139,162,164-165,167,171
+/proc/1909097/stat : 1909097 (cyber) R 1909068 1909097 1909005 0 -1 4194304 68442 0 10 0 604 12 0 0 20 0 1 0 52067864 7233536 1327 75497472000 94088311390208 94088312067261 140736086391648 0 0 0 0 4096 1088 0 0 0 17 12 0 0 0 0 0 94088312166472 94088312184928 94088331886592 140736086395985 140736086396135 140736086396135 140736086396899 0
+/proc/1909097/statm: 1766 1327 604 166 0 793 0
+Current children cumulated CPU time: 6.16 s
+Current children cumulated vsize: 7064 KiB
+Current children cumulated memory: 5308 KiB
+
+Child status: 0
+Real time (s): 6.20792
+CPU time (s): 6.18801
+CPU user time (s): 6.05074
+CPU system time (s): 0.137267
+CPU usage (%): 99.6792
+Max. virtual memory (cumulated for all children) (KiB): 9720
+Max. memory (cumulated for all children) (KiB): 7428
+
+getrusage(RUSAGE_CHILDREN,...) data:
+user time used= 6.05074
+system time used= 0.137267
+maximum resident set size= 23572
+integral shared memory size= 0
+integral unshared data size= 0
+integral unshared stack size= 0
+page reclaims= 68996
+page faults= 11
+swaps= 0
+block input operations= 1808
+block output operations= 32
+messages sent= 0
+messages received= 0
+signals received= 0
+voluntary context switches= 405
+involuntary context switches= 45
+
+
+# summary of solver processes directly reported to runsolver:
+#   pid: 1909097
+#   total CPU time (s): 6.18801
+#   total CPU user time (s): 6.05074
+#   total CPU system time (s): 0.137267
+
+??? end of timestamper thread
+runsolver used 0.332227 second user time and 1.11618 second system time
+
+The end

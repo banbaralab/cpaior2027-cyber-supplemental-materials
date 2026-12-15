@@ -1,0 +1,18 @@
+Reduction mode: sink-scc
+Loading BNET for structural reductions...
+Original variables: 50
+Validating fixed point and reducing BNET...
+Immutable pruned variables: 0
+Sink-SCC pruned variables: 0
+Total pruned variables: 0
+Retained variables: 50
+Converting reduced BNET to primes...
+ERROR failed to run bnet2primes: cmd=/usr/local/lib/python3.10/site-packages/pyboolnet/binaries/BNetToPrime/BNetToPrime_linux64, return_code=-15, out=b''
+Traceback (most recent call last):
+  File "/opt/compute_cyclefree_basin.py", line 154, in <module>
+    main()
+  File "/opt/compute_cyclefree_basin.py", line 142, in main
+    result = compute(args.bnet_file, load_attractor_csv(args.attractor_csv),
+  File "/opt/compute_cyclefree_basin.py", line 114, in compute
+    if set(reduced_primes) != set(retained):
+TypeError: 'NoneType' object is not iterable

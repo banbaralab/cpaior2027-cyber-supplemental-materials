@@ -1,0 +1,15 @@
+Reduction mode: none
+Converting original BNET to primes...
+ERROR failed to run bnet_file2primes: cmd=/usr/local/lib/python3.10/site-packages/pyboolnet/binaries/BNetToPrime/BNetToPrime_linux64 /bench/BBM/model_159.bnet, return_code=-15, out='', err=''
+Traceback (most recent call last):
+  File "/opt/compute_cyclefree_basin.py", line 154, in <module>
+    main()
+  File "/opt/compute_cyclefree_basin.py", line 142, in main
+    result = compute(args.bnet_file, load_attractor_csv(args.attractor_csv),
+  File "/opt/compute_cyclefree_basin.py", line 67, in compute
+    primes = bnet2primes(str(bnet_file))
+  File "/usr/local/lib/python3.10/site-packages/pyboolnet/file_exchange.py", line 49, in bnet2primes
+    primes = bnet_file2primes(fname_bnet=bnet) if os.path.isfile(bnet) else bnet_text2primes(text=bnet)
+  File "/usr/local/lib/python3.10/site-packages/pyboolnet/external/bnet2primes.py", line 66, in bnet_file2primes
+    raise Exception
+Exception

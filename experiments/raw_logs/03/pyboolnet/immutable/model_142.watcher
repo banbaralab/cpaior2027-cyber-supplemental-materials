@@ -1,0 +1,298 @@
+runsolver version 3.4.1 (svn: 3018) Copyright (C) 2010-2013 Olivier ROUSSEL
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+NUMA information:
+  number of nodes: 8
+  memory of node 0: 63700 MiB (58670 MiB free)
+  memory of node 1: 64504 MiB (61290 MiB free)
+  memory of node 2: 64504 MiB (33380 MiB free)
+  memory of node 3: 64504 MiB (60035 MiB free)
+  memory of node 4: 64504 MiB (59254 MiB free)
+  memory of node 5: 64504 MiB (60536 MiB free)
+  memory of node 6: 64504 MiB (60581 MiB free)
+  memory of node 7: 64447 MiB (53466 MiB free)
+  node distances:
+     10  12  12  12  21  21  21  21
+     12  10  12  12  21  21  21  21
+     12  12  10  12  21  21  21  21
+     12  12  12  10  21  21  21  21
+     21  21  21  21  10  12  12  12
+     21  21  21  21  12  10  12  12
+     21  21  21  21  12  12  10  12
+     21  21  21  21  12  12  12  10
+
+command line: /usr/local/bin/runsolver -C 1800 -W 1800 -R 64000 -w /results/model_142_03__pyboolnet__immutable.watcher -v /results/model_142_03__pyboolnet__immutable.var -o /results/model_142_03__pyboolnet__immutable.solver.log python -u /opt/compute_cyclefree_basin.py /bench/BBM/model_142.bnet /bench/BBM/model_142_03.csv --update asynchronous --reduction immutable 
+
+running on 22 cores: 0,5-8,14-15,22-23,25,27,29-31,126-127,134-135,137,139,145,147
+
+Enforcing CPUTime limit (soft limit, will send SIGTERM then SIGKILL): 1800 seconds
+Enforcing CPUTime limit (hard limit, will send SIGXCPU): 1830 seconds
+Enforcing wall clock limit (soft limit, will send SIGTERM then SIGKILL): 1800 seconds
+Enforcing RSS+Swap limit (soft limit, will send SIGTERM then SIGKILL): 65536000 KiB
+Linux 4.18.0-553.190.1.el8_10.x86_64
+Current StackSize limit: 18014398509481983 KiB
+
+solver pid=2288974, runsolver pid=2288944
+
+[startup+0.100073 s]*
+/proc/loadavg: 74.54 75.00 68.93 69/3205 2288975
+/proc/meminfo: memFree=457932420/527542220 swapFree=33533180/33554428
+[pid=2288974] ppid=2288944 vsize=18192 memory=14964 CPUtime=0.08 cores=0,5-8,14-15,22-23,25,27,29-31,33,35,112,117-120,126-127,134-135,137,139,141-143,145,147
+/proc/2288974/stat : 2288974 (python) S 2288944 2288974 2288881 0 -1 4194304 2603 0 86 0 7 1 0 0 20 0 1 0 48611502 18628608 3741 75497472000 94758057545728 94758057550161 140728599684448 0 0 0 0 16781312 2 1 0 0 17 142 0 0 9 0 0 94758057561520 94758057562136 94758069129216 140728599686052 140728599686192 140728599686192 140728599687138 0
+/proc/2288974/statm: 4548 3741 1377 2 0 2676 0
+Current children cumulated CPU time: 0.08 s
+Current children cumulated vsize: 18192 KiB
+Current children cumulated memory: 14964 KiB
+
+[startup+0.316797 s]*
+/proc/loadavg: 74.54 75.00 68.93 68/3205 2288975
+/proc/meminfo: memFree=458001952/527542220 swapFree=33533180/33554428
+[pid=2288974] ppid=2288944 vsize=32160 memory=27988 CPUtime=0.17 cores=0,5-8,14-15,22-23,25,27,29-31,33,35,112,117-120,126-127,134-135,137,139,141-143,145,147
+/proc/2288974/stat : 2288974 (python) R 2288944 2288974 2288881 0 -1 4194304 4995 0 157 0 14 3 0 0 20 0 1 0 48611502 32931840 6997 75497472000 94758057545728 94758057550161 140728599684448 0 0 0 0 16781312 2 0 0 0 17 142 0 0 18 0 0 94758057561520 94758057562136 94758069129216 140728599686052 140728599686192 140728599686192 140728599687138 0
+/proc/2288974/statm: 8040 6997 2337 2 0 4853 0
+Current children cumulated CPU time: 0.17 s
+Current children cumulated vsize: 32160 KiB
+Current children cumulated memory: 27988 KiB
+
+[startup+0.516758 s]*
+/proc/loadavg: 74.54 75.00 68.93 68/3205 2288975
+/proc/meminfo: memFree=457904772/527542220 swapFree=33533180/33554428
+[pid=2288974] ppid=2288944 vsize=116136 memory=40792 CPUtime=0.26 cores=0,5-8,14-15,22-23,25,27,29-31,33,35,112,117-120,126-127,134-135,137,139,141-143,145,147
+/proc/2288974/stat : 2288974 (python) D 2288944 2288974 2288881 0 -1 4194304 7089 0 231 0 20 6 0 0 20 0 1 0 48611502 118923264 10198 75497472000 94758057545728 94758057550161 140728599684448 0 0 0 0 16781312 2 0 0 0 17 142 0 0 28 0 0 94758057561520 94758057562136 94758069129216 140728599686052 140728599686192 140728599686192 140728599687138 0
+/proc/2288974/statm: 29034 10198 3547 2 0 15570 0
+Current children cumulated CPU time: 0.26 s
+Current children cumulated vsize: 116136 KiB
+Current children cumulated memory: 40792 KiB
+
+[startup+0.715912 s]*
+/proc/loadavg: 74.54 75.00 68.93 54/3205 2288975
+/proc/meminfo: memFree=457881120/527542220 swapFree=33533180/33554428
+[pid=2288974] ppid=2288944 vsize=132876 memory=52900 CPUtime=0.35 cores=0,5-8,14-15,22-23,25,27,29-31,33,35,112,117-120,126-127,134-135,137,139,141-143,145,147
+/proc/2288974/stat : 2288974 (python) R 2288944 2288974 2288881 0 -1 4194304 9166 0 301 0 27 8 0 0 20 0 1 0 48611502 136065024 13225 75497472000 94758057545728 94758057550161 140728599684448 0 0 0 0 16781312 2 0 0 0 17 142 0 0 37 0 0 94758057561520 94758057562136 94758069129216 140728599686052 140728599686192 140728599686192 140728599687138 0
+/proc/2288974/statm: 33219 13225 4518 2 0 17567 0
+Current children cumulated CPU time: 0.35 s
+Current children cumulated vsize: 132876 KiB
+Current children cumulated memory: 52900 KiB
+
+[startup+1.50021 s]*
+/proc/loadavg: 74.54 75.00 68.93 67/3207 2288978
+/proc/meminfo: memFree=457898480/527542220 swapFree=33533180/33554428
+[pid=2288974] ppid=2288944 vsize=166656 memory=76932 CPUtime=0.7 cores=0,5-8,14-15,22-23,25,27,29-31,33,35,112,117-120,126-127,134-135,137,139,141-143,145,147
+/proc/2288974/stat : 2288974 (python) S 2288944 2288974 2288881 0 -1 4194304 13360 0 378 0 59 11 0 0 20 0 1 0 48611502 170655744 19233 75497472000 94758057545728 94758057550161 140728599684448 0 0 0 0 16781312 2 1 0 0 17 33 0 0 51 0 0 94758057561520 94758057562136 94758069129216 140728599686052 140728599686192 140728599686192 140728599687138 0
+/proc/2288974/statm: 41664 19233 5879 2 0 22774 0
+[pid=2288978] ppid=2288974 vsize=5964 memory=3912 CPUtime=0.24 cores=0,5-8,14-15,22-23,25,27,29-31,33,35,112,117-120,126-127,134-135,137,139,141-143,145,147
+/proc/2288978/stat : 2288978 (BNetToPrime_lin) R 2288974 2288974 2288881 0 -1 4194304 249 0 3 0 24 0 0 0 20 0 1 0 48611637 6107136 978 75497472000 4194304 4299828 140729498536464 0 0 0 0 0 0 0 0 0 17 31 0 0 0 0 0 6397400 6398600 35414016 140729498540944 140729498541035 140729498541035 140729498541981 0
+/proc/2288978/statm: 1491 978 859 26 0 154 0
+Current children cumulated CPU time: 0.94 s
+Current children cumulated vsize: 172620 KiB
+Current children cumulated memory: 80844 KiB
+
+[startup+3.1003 s]
+/proc/loadavg: 73.93 74.86 68.92 69/3224 2289058
+/proc/meminfo: memFree=458136032/527542220 swapFree=33533180/33554428
+[pid=2288974] ppid=2288944 vsize=166656 memory=76932 CPUtime=0.7 cores=0,5-8,14-15,22-23,25,27,29-31,33,35,112,117-120,126-127,134-135,137,139,141-143,145,147
+/proc/2288974/stat : 2288974 (python) S 2288944 2288974 2288881 0 -1 4194304 13360 0 378 0 59 11 0 0 20 0 1 0 48611502 170655744 19233 75497472000 94758057545728 94758057550161 140728599684448 0 0 0 0 16781312 2 1 0 0 17 33 0 0 51 0 0 94758057561520 94758057562136 94758069129216 140728599686052 140728599686192 140728599686192 140728599687138 0
+/proc/2288974/statm: 41664 19233 5879 2 0 22774 0
+[pid=2288978] ppid=2288974 vsize=5964 memory=3912 CPUtime=1.73 cores=0,5-8,14-15,22-23,25,27,29-31,33,35,112,117-120,126-127,134-135,137,139,141-143,145,147
+/proc/2288978/stat : 2288978 (BNetToPrime_lin) R 2288974 2288974 2288881 0 -1 4194304 249 0 3 0 173 0 0 0 20 0 1 0 48611637 6107136 978 75497472000 4194304 4299828 140729498536464 0 0 0 0 0 0 0 0 0 17 31 0 0 0 0 0 6397400 6398600 35414016 140729498540944 140729498541035 140729498541035 140729498541981 0
+/proc/2288978/statm: 1491 978 859 26 0 154 0
+Current children cumulated CPU time: 2.43 s
+Current children cumulated vsize: 172620 KiB
+Current children cumulated memory: 80844 KiB
+heavy processes:
+  %CPU=99 pid=2242857 uid=65534 cmd=
+  %CPU=99 pid=2242858 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242859 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242861 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242862 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242863 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242864 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242865 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242866 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242867 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242868 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242869 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242870 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242871 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242872 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242873 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242874 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242875 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242876 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242877 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242878 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242879 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242880 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242881 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242882 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242883 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242884 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242885 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242886 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242887 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242888 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242889 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242890 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242891 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242892 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242893 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242894 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242895 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242896 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242897 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242898 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242899 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242900 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242901 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242902 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242903 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242904 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242905 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242906 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=99 pid=2242907 uid=65534 cmd=/home/b/b39552/OpenFOAM/b39552-9/platforms/linux64GccDPInt32Opt/bin/rhoMultiComponentDiffFoam -case ./dataassim/dataassim_8 -par
+  %CPU=1158 pid=2252373 uid=65534 cmd=/opt/system/app/matlab/R2025a/bin/glnxa64/MATLAB -batch addpath(genpath('src')); addpath('tests'); addpath('/LARGE1/gr10230/b400
+  %CPU=16 pid=2289012 uid=65534 cmd=slurmstepd: [27979496.batch] 
+  %CPU=107 pid=2289017 uid=65534 cmd=perl /LARGE0/gr10628/ogawaprj/ngs/command_packages/nanoseq/local/bin/indelCaller_step1_fixindel.pl -o ./tmpNanoSeq/indel/194.ind
+  %CPU=12 pid=2289021 uid=65534 cmd=gzip -cd ./tmpNanoSeq/dsa/194.dsa.bed.gz 
+  %CPU=28 pid=2289079 uid=65534 cmd=srun --mpi=pmi2 /home/b/b39469/vasp_portable/bin/vasp_std 
+  %CPU=78 pid=2289080 uid=65534 cmd=perl /LARGE0/gr10628/ogawaprj/ngs/command_packages/nanoseq/local/bin/indelCaller_step1_fixindel.pl -o ./tmpNanoSeq/indel/195.ind
+  %CPU=416 pid=2289100 uid=65534 cmd=slurmstepd: [27979496.0] 
+
+[startup+6.30028 s]
+/proc/loadavg: 73.93 74.86 68.92 78/3230 2289361
+/proc/meminfo: memFree=457496016/527542220 swapFree=33533180/33554428
+[pid=2288974] ppid=2288944 vsize=166656 memory=76932 CPUtime=0.7 cores=0,5-8,14-15,22-23,25,27,29-31,33,35,112,117-120,126-127,134-135,137,139,141-143,145,147
+/proc/2288974/stat : 2288974 (python) S 2288944 2288974 2288881 0 -1 4194304 13360 0 378 0 59 11 0 0 20 0 1 0 48611502 170655744 19233 75497472000 94758057545728 94758057550161 140728599684448 0 0 0 0 16781312 2 1 0 0 17 33 0 0 51 0 0 94758057561520 94758057562136 94758069129216 140728599686052 140728599686192 140728599686192 140728599687138 0
+/proc/2288974/statm: 41664 19233 5879 2 0 22774 0
+[pid=2288978] ppid=2288974 vsize=6160 memory=3912 CPUtime=4.92 cores=0,5-8,14-15,22-23,25,27,29-31,33,35,112,117-120,126-127,134-135,137,139,141-143,145,147
+/proc/2288978/stat : 2288978 (BNetToPrime_lin) R 2288974 2288974 2288881 0 -1 4194304 276 0 3 0 492 0 0 0 20 0 1 0 48611637 6307840 978 75497472000 4194304 4299828 140729498536464 0 0 0 0 0 0 0 0 0 17 14 0 0 0 0 0 6397400 6398600 35414016 140729498540944 140729498541035 140729498541035 140729498541981 0
+/proc/2288978/statm: 1540 978 859 26 0 203 0
+Current children cumulated CPU time: 5.62 s
+Current children cumulated vsize: 172816 KiB
+Current children cumulated memory: 80844 KiB
+
+[startup+12.8216 s]
+/proc/loadavg: 74.56 74.97 69.01 76/3181 2289745
+/proc/meminfo: memFree=452121912/527542220 swapFree=33533180/33554428
+[pid=2288974] ppid=2288944 vsize=166656 memory=76932 CPUtime=0.7 cores=0,5-8,14-15,22-23,25,27,29-31,33,35,112,117-120,126-127,134-135,137,139,141-143,145,147
+/proc/2288974/stat : 2288974 (python) S 2288944 2288974 2288881 0 -1 4194304 13360 0 378 0 59 11 0 0 20 0 1 0 48611502 170655744 19233 75497472000 94758057545728 94758057550161 140728599684448 0 0 0 0 16781312 2 1 0 0 17 33 0 0 51 0 0 94758057561520 94758057562136 94758069129216 140728599686052 140728599686192 140728599686192 140728599687138 0
+/proc/2288974/statm: 41664 19233 5879 2 0 22774 0
+[pid=2288978] ppid=2288974 vsize=106864 memory=77368 CPUtime=11.41 cores=0,5-8,14-15,22-23,25,27,29-31,33,35,112,117-120,126-127,134-135,137,139,141-143,145,147
+/proc/2288978/stat : 2288978 (BNetToPrime_lin) R 2288974 2288974 2288881 0 -1 4194304 14315 0 3 0 1138 3 0 0 20 0 1 0 48611637 109428736 19342 75497472000 4194304 4299828 140729498536464 0 0 0 0 0 0 0 0 0 17 29 0 0 0 0 0 6397400 6398600 35414016 140729498540944 140729498541035 140729498541035 140729498541981 0
+/proc/2288978/statm: 26716 19342 859 26 0 25379 0
+Current children cumulated CPU time: 12.11 s
+Current children cumulated vsize: 273520 KiB
+Current children cumulated memory: 154300 KiB
+
+[startup+25.5002 s]
+/proc/loadavg: 73.52 74.72 69.00 73/3128 2290067
+/proc/meminfo: memFree=450585520/527542220 swapFree=33533180/33554428
+[pid=2288974] ppid=2288944 vsize=166656 memory=77196 CPUtime=24.49 cores=0,5-8,14-15,22-23,25,27,29-31,33,35,112,117-120,126-127,134-135,137,139,141-143,145,147
+/proc/2288974/stat : 2288974 (python) S 2288944 2288974 2288881 0 -1 4194304 13432 17158 378 4 60 11 2373 5 20 0 1 0 48611502 170655744 19299 75497472000 94758057545728 94758057550161 140728599684448 0 0 0 0 16781312 2 1 0 0 17 126 0 0 51 0 0 94758057561520 94758057562136 94758069129216 140728599686052 140728599686192 140728599686192 140728599687138 0
+/proc/2288974/statm: 41664 19299 5879 2 0 22774 0
+Current children cumulated CPU time: 24.49 s
+Current children cumulated vsize: 166656 KiB
+Current children cumulated memory: 77196 KiB
+
+[startup+26.9916 s]
+# the end of solver process 2288974 was just reported to runsolver
+# cumulated CPU time of all completed processes:  user=26.0098 s, system=0.199848 s
+
+Solver just ended.
+??? end of watcher thread
+Dumping a history of the last processes samples
+
+[startup+26.1004 s]
+/proc/loadavg: 73.52 74.72 69.00 62/3128 2290068
+/proc/meminfo: memFree=450592300/527542220 swapFree=33533180/33554428
+[pid=2288974] ppid=2288944 vsize=166656 memory=77196 CPUtime=24.49 cores=0,5-8,14-15,22-23,25,27,29-31,33,35,112,117-120,126-127,134-135,137,139,141-143,145,147
+/proc/2288974/stat : 2288974 (python) S 2288944 2288974 2288881 0 -1 4194304 13432 17158 378 4 60 11 2373 5 20 0 1 0 48611502 170655744 19299 75497472000 94758057545728 94758057550161 140728599684448 0 0 0 0 16781312 2 1 0 0 17 126 0 0 51 0 0 94758057561520 94758057562136 94758069129216 140728599686052 140728599686192 140728599686192 140728599687138 0
+/proc/2288974/statm: 41664 19299 5879 2 0 22774 0
+[pid=2290068] ppid=2288974 vsize=62960 memory=22536 CPUtime=0.79 cores=0,5-8,14-15,22-23,25,27,29-31,33,35,112,117-120,126-127,134-135,137,139,141-143,145,147
+/proc/2290068/stat : 2290068 (NuSMVa_linux64) R 2288974 2288974 2288881 0 -1 4194304 2664 0 72 0 79 0 0 0 20 0 1 0 48614025 64471040 5634 75497472000 4194304 7931321 140736048059088 0 0 0 0 0 512 0 0 0 17 27 0 0 4 0 0 10030016 10037704 30765056 140736048065319 140736048065457 140736048065457 140736048066470 0
+/proc/2290068/statm: 15740 5634 1721 913 0 4251 0
+Current children cumulated CPU time: 25.28 s
+Current children cumulated vsize: 229616 KiB
+Current children cumulated memory: 99732 KiB
+
+[startup+26.5004 s]
+/proc/loadavg: 73.52 74.72 69.00 62/3128 2290068
+/proc/meminfo: memFree=450592300/527542220 swapFree=33533180/33554428
+[pid=2288974] ppid=2288944 vsize=166656 memory=77196 CPUtime=24.49 cores=0,5-8,14-15,22-23,25,27,29-31,33,35,112,117-120,126-127,134-135,137,139,141-143,145,147
+/proc/2288974/stat : 2288974 (python) S 2288944 2288974 2288881 0 -1 4194304 13432 17158 378 4 60 11 2373 5 20 0 1 0 48611502 170655744 19299 75497472000 94758057545728 94758057550161 140728599684448 0 0 0 0 16781312 2 1 0 0 17 126 0 0 51 0 0 94758057561520 94758057562136 94758069129216 140728599686052 140728599686192 140728599686192 140728599687138 0
+/proc/2288974/statm: 41664 19299 5879 2 0 22774 0
+[pid=2290068] ppid=2288974 vsize=62960 memory=22536 CPUtime=1.19 cores=0,5-8,14-15,22-23,25,27,29-31,33,35,112,117-120,126-127,134-135,137,139,141-143,145,147
+/proc/2290068/stat : 2290068 (NuSMVa_linux64) R 2288974 2288974 2288881 0 -1 4194304 2672 0 72 0 119 0 0 0 20 0 1 0 48614025 64471040 5634 75497472000 4194304 7931321 140736048059088 0 0 0 0 0 512 0 0 0 17 27 0 0 4 0 0 10030016 10037704 30765056 140736048065319 140736048065457 140736048065457 140736048066470 0
+/proc/2290068/statm: 15740 5634 1721 913 0 4251 0
+Current children cumulated CPU time: 25.68 s
+Current children cumulated vsize: 229616 KiB
+Current children cumulated memory: 99732 KiB
+
+[startup+26.7004 s]
+/proc/loadavg: 73.52 74.72 69.00 62/3128 2290068
+/proc/meminfo: memFree=450592300/527542220 swapFree=33533180/33554428
+[pid=2288974] ppid=2288944 vsize=166656 memory=77196 CPUtime=24.49 cores=0,5-8,14-15,22-23,25,27,29-31,33,35,112,117-120,126-127,134-135,137,139,141-143,145,147
+/proc/2288974/stat : 2288974 (python) S 2288944 2288974 2288881 0 -1 4194304 13432 17158 378 4 60 11 2373 5 20 0 1 0 48611502 170655744 19299 75497472000 94758057545728 94758057550161 140728599684448 0 0 0 0 16781312 2 1 0 0 17 126 0 0 51 0 0 94758057561520 94758057562136 94758069129216 140728599686052 140728599686192 140728599686192 140728599687138 0
+/proc/2288974/statm: 41664 19299 5879 2 0 22774 0
+[pid=2290068] ppid=2288974 vsize=66144 memory=25968 CPUtime=1.4 cores=0,5-8,14-15,22-23,25,27,29-31,33,35,112,117-120,126-127,134-135,137,139,141-143,145,147
+/proc/2290068/stat : 2290068 (NuSMVa_linux64) R 2288974 2288974 2288881 0 -1 4194304 3484 0 72 0 139 1 0 0 20 0 1 0 48614025 67731456 6492 75497472000 4194304 7931321 140736048059088 0 0 0 0 0 512 0 0 0 17 27 0 0 4 0 0 10030016 10037704 30765056 140736048065319 140736048065457 140736048065457 140736048066470 0
+/proc/2290068/statm: 16536 6492 1721 913 0 5047 0
+Current children cumulated CPU time: 25.89 s
+Current children cumulated vsize: 232800 KiB
+Current children cumulated memory: 103164 KiB
+
+[startup+26.8003 s]
+/proc/loadavg: 73.52 74.72 69.00 62/3128 2290068
+/proc/meminfo: memFree=450592300/527542220 swapFree=33533180/33554428
+[pid=2288974] ppid=2288944 vsize=166656 memory=77196 CPUtime=24.49 cores=0,5-8,14-15,22-23,25,27,29-31,33,35,112,117-120,126-127,134-135,137,139,141-143,145,147
+/proc/2288974/stat : 2288974 (python) S 2288944 2288974 2288881 0 -1 4194304 13432 17158 378 4 60 11 2373 5 20 0 1 0 48611502 170655744 19299 75497472000 94758057545728 94758057550161 140728599684448 0 0 0 0 16781312 2 1 0 0 17 126 0 0 51 0 0 94758057561520 94758057562136 94758069129216 140728599686052 140728599686192 140728599686192 140728599687138 0
+/proc/2288974/statm: 41664 19299 5879 2 0 22774 0
+[pid=2290068] ppid=2288974 vsize=68668 memory=28400 CPUtime=1.5 cores=0,5-8,14-15,22-23,25,27,29-31,33,35,112,117-120,126-127,134-135,137,139,141-143,145,147
+/proc/2290068/stat : 2290068 (NuSMVa_linux64) R 2288974 2288974 2288881 0 -1 4194304 4115 0 72 0 149 1 0 0 20 0 1 0 48614025 70316032 7100 75497472000 4194304 7931321 140736048059088 0 0 0 0 0 512 0 0 0 17 27 0 0 4 0 0 10030016 10037704 30765056 140736048065319 140736048065457 140736048065457 140736048066470 0
+/proc/2290068/statm: 17167 7100 1721 913 0 5678 0
+Current children cumulated CPU time: 25.99 s
+Current children cumulated vsize: 235324 KiB
+Current children cumulated memory: 105596 KiB
+
+Child status: 0
+Real time (s): 26.9917
+CPU time (s): 26.2096
+CPU user time (s): 26.0098
+CPU system time (s): 0.199848
+CPU usage (%): 97.1025
+Max. virtual memory (cumulated for all children) (KiB): 275512
+Max. memory (cumulated for all children) (KiB): 175616
+
+getrusage(RUSAGE_CHILDREN,...) data:
+user time used= 26.0098
+system time used= 0.199848
+maximum resident set size= 98684
+integral shared memory size= 0
+integral unshared data size= 0
+integral unshared stack size= 0
+page reclaims= 35366
+page faults= 463
+swaps= 0
+block input operations= 100184
+block output operations= 56
+messages sent= 0
+messages received= 0
+signals received= 0
+voluntary context switches= 10411
+involuntary context switches= 54
+
+
+# summary of solver processes directly reported to runsolver:
+#   pid: 2288974
+#   total CPU time (s): 26.2096
+#   total CPU user time (s): 26.0098
+#   total CPU system time (s): 0.199848
+
+??? end of timestamper thread
+runsolver used 0.796534 second user time and 2.77882 second system time
+
+The end

@@ -1,0 +1,266 @@
+runsolver version 3.4.1 (svn: 3018) Copyright (C) 2010-2013 Olivier ROUSSEL
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+NUMA information:
+  number of nodes: 8
+  memory of node 0: 63700 MiB (60849 MiB free)
+  memory of node 1: 64504 MiB (49317 MiB free)
+  memory of node 2: 64504 MiB (40080 MiB free)
+  memory of node 3: 64504 MiB (59211 MiB free)
+  memory of node 4: 64461 MiB (42041 MiB free)
+  memory of node 5: 64504 MiB (46472 MiB free)
+  memory of node 6: 64504 MiB (62798 MiB free)
+  memory of node 7: 64491 MiB (60982 MiB free)
+  node distances:
+     10  12  12  12  21  21  21  21
+     12  10  12  12  21  21  21  21
+     12  12  10  12  21  21  21  21
+     12  12  12  10  21  21  21  21
+     21  21  21  21  10  12  12  12
+     21  21  21  21  12  10  12  12
+     21  21  21  21  12  12  10  12
+     21  21  21  21  12  12  12  10
+
+command line: /usr/local/bin/runsolver -C 1800 -W 1800 -R 64000 -w /results/model_147__pyboolnet__sink-scc.watcher -v /results/model_147__pyboolnet__sink-scc.var -o /results/model_147__pyboolnet__sink-scc.solver.log python -u /opt/compute_cyclefree_basin.py /bench/BBM/model_147.bnet /bench/BBM/model_147_01.csv --update asynchronous --reduction sink-scc 
+
+running on 25 cores: 14-15,47,52,55,126-127,159,164,167,95,97,99,101-103,108,207,209,211,216-220
+
+Enforcing CPUTime limit (soft limit, will send SIGTERM then SIGKILL): 1800 seconds
+Enforcing CPUTime limit (hard limit, will send SIGXCPU): 1830 seconds
+Enforcing wall clock limit (soft limit, will send SIGTERM then SIGKILL): 1800 seconds
+Enforcing RSS+Swap limit (soft limit, will send SIGTERM then SIGKILL): 65536000 KiB
+Linux 4.18.0-553.159.1.el8_10.x86_64
+Current StackSize limit: 18014398509481983 KiB
+
+solver pid=3758417, runsolver pid=3758390
+
+[startup+0.100091 s]*
+/proc/loadavg: 82.17 82.20 82.15 83/3577 3758418
+/proc/meminfo: memFree=431865468/527542224 swapFree=32168916/33554428
+[pid=3758417] ppid=3758390 vsize=17128 memory=14448 CPUtime=0.08 cores=14-15,47,52,55,95,97,99,101-108,126-127,159,164,167,207,209,211,213-220
+/proc/3758417/stat : 3758417 (python) R 3758390 3758417 3758330 0 -1 4194304 2485 0 83 0 6 2 0 0 20 0 1 0 505517558 17539072 3612 75497472000 94388248195072 94388248199505 140727770174320 0 0 0 0 16781312 2 0 0 0 17 127 0 0 10 0 0 94388248210864 94388248211480 94388267253760 140727770176421 140727770176560 140727770176560 140727770177506 0
+/proc/3758417/statm: 4282 3612 1342 2 0 2419 0
+Current children cumulated CPU time: 0.08 s
+Current children cumulated vsize: 17128 KiB
+Current children cumulated memory: 14448 KiB
+
+[startup+0.327516 s]*
+/proc/loadavg: 82.08 82.18 82.14 82/3577 3758418
+/proc/meminfo: memFree=431836052/527542224 swapFree=32168916/33554428
+[pid=3758417] ppid=3758390 vsize=31904 memory=25240 CPUtime=0.19 cores=14-15,47,52,55,95,97,99,101-108,126-127,159,164,167,207,209,211,213-220
+/proc/3758417/stat : 3758417 (python) D 3758390 3758417 3758330 0 -1 4194304 4868 0 125 0 13 6 0 0 20 0 1 0 505517558 32669696 6310 75497472000 94388248195072 94388248199505 140727770174320 0 0 0 0 16781312 2 0 0 0 17 127 0 0 19 0 0 94388248210864 94388248211480 94388267253760 140727770176421 140727770176560 140727770176560 140727770177506 0
+/proc/3758417/statm: 7976 6310 1725 2 0 4799 0
+Current children cumulated CPU time: 0.19 s
+Current children cumulated vsize: 31904 KiB
+Current children cumulated memory: 25240 KiB
+
+[startup+0.52097 s]*
+/proc/loadavg: 82.08 82.18 82.14 82/3577 3758418
+/proc/meminfo: memFree=431817796/527542224 swapFree=32168916/33554428
+[pid=3758417] ppid=3758390 vsize=79996 memory=34328 CPUtime=0.26 cores=14-15,47,52,55,95,97,99,101-108,126-127,159,164,167,207,209,211,213-220
+/proc/3758417/stat : 3758417 (python) D 3758390 3758417 3758330 0 -1 4194304 6200 0 189 0 18 8 0 0 20 0 1 0 505517558 81915904 8582 75497472000 94388248195072 94388248199505 140727770174320 0 0 0 0 16781312 2 0 0 0 17 14 0 0 30 0 0 94388248210864 94388248211480 94388267253760 140727770176421 140727770176560 140727770176560 140727770177506 0
+/proc/3758417/statm: 19999 8582 2729 2 0 6569 0
+Current children cumulated CPU time: 0.26 s
+Current children cumulated vsize: 79996 KiB
+Current children cumulated memory: 34328 KiB
+
+[startup+0.729868 s]*
+/proc/loadavg: 82.08 82.18 82.14 82/3577 3758418
+/proc/meminfo: memFree=431762916/527542224 swapFree=32168916/33554428
+[pid=3758417] ppid=3758390 vsize=125624 memory=46756 CPUtime=0.33 cores=14-15,47,52,55,95,97,99,101-108,126-127,159,164,167,207,209,211,213-220
+/proc/3758417/stat : 3758417 (python) D 3758390 3758417 3758330 0 -1 4194304 8152 0 263 0 23 10 0 0 20 0 1 0 505517558 128638976 11689 75497472000 94388248195072 94388248199505 140727770174320 0 0 0 0 16781312 2 0 0 0 17 15 0 0 41 0 0 94388248210864 94388248211480 94388267253760 140727770176421 140727770176560 140727770176560 140727770177506 0
+/proc/3758417/statm: 31406 11689 3942 2 0 16624 0
+Current children cumulated CPU time: 0.33 s
+Current children cumulated vsize: 125624 KiB
+Current children cumulated memory: 46756 KiB
+
+[startup+1.50038 s]*
+/proc/loadavg: 82.08 82.18 82.14 82/3577 3758418
+/proc/meminfo: memFree=431702468/527542224 swapFree=32168916/33554428
+[pid=3758417] ppid=3758390 vsize=166780 memory=76720 CPUtime=0.84 cores=14-15,47,52,55,95,97,99,101-108,126-127,159,164,167,207,209,211,213-220
+/proc/3758417/stat : 3758417 (python) S 3758390 3758417 3758330 0 -1 4194304 13367 0 378 0 71 13 0 0 20 0 1 0 505517558 170782720 19180 75497472000 94388248195072 94388248199505 140727770174320 0 0 0 0 16781312 2 1 0 0 17 14 0 0 60 0 0 94388248210864 94388248211480 94388267253760 140727770176421 140727770176560 140727770176560 140727770177506 0
+/proc/3758417/statm: 41695 19180 5817 2 0 22805 0
+[pid=3758419] ppid=3758417 vsize=5880 memory=3796 CPUtime=0.02 cores=14-15,47,52,55,95,97,99,101-108,126-127,159,164,167,207,209,211,213-220
+/proc/3758419/stat : 3758419 (BNetToPrime_lin) R 3758417 3758417 3758330 0 -1 4194304 165 0 3 0 2 0 0 0 20 0 1 0 505517717 6021120 949 75497472000 4194304 4299828 140726311820320 0 0 0 0 0 0 0 0 0 17 164 0 0 0 0 0 6397400 6398600 17268736 140726311824272 140726311824363 140726311824363 140726311825309 0
+/proc/3758419/statm: 1470 949 875 26 0 133 0
+Current children cumulated CPU time: 0.86 s
+Current children cumulated vsize: 172660 KiB
+Current children cumulated memory: 80516 KiB
+
+[startup+3.10034 s]
+/proc/loadavg: 82.08 82.18 82.14 82/3578 3758419
+/proc/meminfo: memFree=431702416/527542224 swapFree=32168916/33554428
+[pid=3758417] ppid=3758390 vsize=166780 memory=76720 CPUtime=0.84 cores=14-15,47,52,55,95,97,99,101-108,126-127,159,164,167,207,209,211,213-220
+/proc/3758417/stat : 3758417 (python) S 3758390 3758417 3758330 0 -1 4194304 13367 0 378 0 71 13 0 0 20 0 1 0 505517558 170782720 19180 75497472000 94388248195072 94388248199505 140727770174320 0 0 0 0 16781312 2 1 0 0 17 14 0 0 60 0 0 94388248210864 94388248211480 94388267253760 140727770176421 140727770176560 140727770176560 140727770177506 0
+/proc/3758417/statm: 41695 19180 5817 2 0 22805 0
+[pid=3758419] ppid=3758417 vsize=5880 memory=3796 CPUtime=1.5 cores=14-15,47,52,55,95,97,99,101-108,126-127,159,164,167,207,209,211,213-220
+/proc/3758419/stat : 3758419 (BNetToPrime_lin) R 3758417 3758417 3758330 0 -1 4194304 177 0 3 0 150 0 0 0 20 0 1 0 505517717 6021120 949 75497472000 4194304 4299828 140726311820320 0 0 0 0 0 0 0 0 0 17 164 0 0 0 0 0 6397400 6398600 17268736 140726311824272 140726311824363 140726311824363 140726311825309 0
+/proc/3758419/statm: 1470 949 875 26 0 133 0
+Current children cumulated CPU time: 2.34 s
+Current children cumulated vsize: 172660 KiB
+Current children cumulated memory: 80516 KiB
+heavy processes:
+  %CPU=99 pid=796230 uid=65534 cmd=
+  %CPU=99 pid=796341 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/775264c/./a.out 
+  %CPU=99 pid=796390 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/765402f/./a.out 
+  %CPU=99 pid=796441 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/7c567fa/./a.out 
+  %CPU=99 pid=796473 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/7dfff4f/./a.out 
+  %CPU=99 pid=796526 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/7fccc1f/./a.out 
+  %CPU=99 pid=796593 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/801a6e7/./a.out 
+  %CPU=99 pid=796675 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/806e25c/./a.out 
+  %CPU=99 pid=796710 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/7e18d4e/./a.out 
+  %CPU=99 pid=798050 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/81909ba/./a.out 
+  %CPU=99 pid=798115 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/82f46f8/./a.out 
+  %CPU=99 pid=798168 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/834f85b/./a.out 
+  %CPU=99 pid=798217 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/83d701d/./a.out 
+  %CPU=99 pid=798260 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/8648a69/./a.out 
+  %CPU=99 pid=798305 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/83ae4f5/./a.out 
+  %CPU=99 pid=798343 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/8773583/./a.out 
+  %CPU=99 pid=798381 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/8d90f69/./a.out 
+  %CPU=99 pid=798420 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/8ec9531/./a.out 
+  %CPU=99 pid=798465 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/9548d26/./a.out 
+  %CPU=99 pid=798506 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/9135e11/./a.out 
+  %CPU=99 pid=798624 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/97f4720/./a.out 
+  %CPU=99 pid=798660 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/966fade/./a.out 
+  %CPU=99 pid=798842 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/9a989a4/./a.out 
+  %CPU=98 pid=808237 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808238 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808239 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808240 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808241 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808242 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808243 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808244 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808245 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808246 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808247 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808248 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808249 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808250 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808251 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808252 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808253 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808254 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808255 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808256 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808257 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808258 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808259 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808260 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808261 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808262 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808263 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808264 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808265 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808266 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808267 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808268 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808269 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808270 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808271 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808272 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808273 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808274 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808275 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808276 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808277 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808278 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808279 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808280 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808281 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808282 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808283 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808284 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808285 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808286 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808287 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808288 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808289 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808290 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808291 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=98 pid=808292 uid=65534 cmd=/home/b/b38798/sy/vasp.6.4.3_MH-WT-PB-VAC-MetaD_QTB_GFIT_20261103/build/std/vasp 
+  %CPU=99 pid=3723464 uid=65534 cmd=/opt/solver/kat_xcsp_solver /input/VRP_LC-13-11-15-s3_c24.xml.lzma --cop-pipeline guarded-basic --cop-objective-cut direct-expr 
+
+[startup+4.7179 s]
+# the end of solver process 3758417 was just reported to runsolver
+# cumulated CPU time of all completed processes:  user=3.74506 s, system=0.176326 s
+
+Solver just ended.
+??? end of watcher thread
+Dumping a history of the last processes samples
+
+[startup+4.10049 s]
+/proc/loadavg: 82.08 82.18 82.14 89/3578 3758419
+/proc/meminfo: memFree=431705564/527542224 swapFree=32168916/33554428
+[pid=3758417] ppid=3758390 vsize=166780 memory=76720 CPUtime=0.84 cores=14-15,47,52,55,95,97,99,101-108,126-127,159,164,167,207,209,211,213-220
+/proc/3758417/stat : 3758417 (python) S 3758390 3758417 3758330 0 -1 4194304 13367 0 378 0 71 13 0 0 20 0 1 0 505517558 170782720 19180 75497472000 94388248195072 94388248199505 140727770174320 0 0 0 0 16781312 2 1 0 0 17 14 0 0 60 0 0 94388248210864 94388248211480 94388267253760 140727770176421 140727770176560 140727770176560 140727770177506 0
+/proc/3758417/statm: 41695 19180 5817 2 0 22805 0
+[pid=3758419] ppid=3758417 vsize=9560 memory=7140 CPUtime=2.49 cores=14-15,47,52,55,95,97,99,101-108,126-127,159,164,167,207,209,211,213-220
+/proc/3758419/stat : 3758419 (BNetToPrime_lin) R 3758417 3758417 3758330 0 -1 4194304 1528 0 3 0 249 0 0 0 20 0 1 0 505517717 9789440 1785 75497472000 4194304 4299828 140726311820320 0 0 0 0 0 0 0 0 0 17 164 0 0 0 0 0 6397400 6398600 17268736 140726311824272 140726311824363 140726311824363 140726311825309 0
+/proc/3758419/statm: 2390 1785 875 26 0 1053 0
+Current children cumulated CPU time: 3.33 s
+Current children cumulated vsize: 176340 KiB
+Current children cumulated memory: 83860 KiB
+
+[startup+4.50037 s]
+/proc/loadavg: 82.08 82.18 82.14 89/3578 3758419
+/proc/meminfo: memFree=431705564/527542224 swapFree=32168916/33554428
+[pid=3758417] ppid=3758390 vsize=166780 memory=76720 CPUtime=3.69 cores=14-15,47,52,55,95,97,99,101-108,126-127,159,164,167,207,209,211,213-220
+/proc/3758417/stat : 3758417 (python) S 3758390 3758417 3758330 0 -1 4194304 13397 1961 378 4 72 13 284 0 20 0 1 0 505517558 170782720 19180 75497472000 94388248195072 94388248199505 140727770174320 0 0 0 0 16781312 2 1 0 0 17 167 0 0 60 0 0 94388248210864 94388248211480 94388267253760 140727770176421 140727770176560 140727770176560 140727770177506 0
+/proc/3758417/statm: 41695 19180 5817 2 0 22805 0
+Current children cumulated CPU time: 3.69 s
+Current children cumulated vsize: 166780 KiB
+Current children cumulated memory: 76720 KiB
+
+[startup+4.70033 s]
+/proc/loadavg: 82.08 82.18 82.14 89/3578 3758419
+/proc/meminfo: memFree=431705564/527542224 swapFree=32168916/33554428
+[pid=3758417] ppid=3758390 vsize=166780 memory=76720 CPUtime=3.87 cores=14-15,47,52,55,95,97,99,101-108,126-127,159,164,167,207,209,211,213-220
+/proc/3758417/stat : 3758417 (python) R 3758390 3758417 3758330 0 -1 4194304 13404 3615 378 78 84 13 289 1 20 0 1 0 505517558 170782720 19180 75497472000 94388248195072 94388248199505 140727770174320 0 0 0 0 16781312 0 0 0 0 17 167 0 0 60 0 0 94388248210864 94388248211480 94388267253760 140727770176421 140727770176560 140727770176560 140727770177506 0
+/proc/3758417/statm: 41695 19180 5817 2 0 22805 0
+Current children cumulated CPU time: 3.87 s
+Current children cumulated vsize: 166780 KiB
+Current children cumulated memory: 76720 KiB
+
+Child status: 0
+Real time (s): 4.71809
+CPU time (s): 3.92139
+CPU user time (s): 3.74506
+CPU system time (s): 0.176326
+CPU usage (%): 83.1139
+Max. virtual memory (cumulated for all children) (KiB): 176340
+Max. memory (cumulated for all children) (KiB): 84124
+
+getrusage(RUSAGE_CHILDREN,...) data:
+user time used= 3.74506
+system time used= 0.176326
+maximum resident set size= 77800
+integral shared memory size= 0
+integral unshared data size= 0
+integral unshared stack size= 0
+page reclaims= 17731
+page faults= 463
+swaps= 0
+block input operations= 100136
+block output operations= 48
+messages sent= 0
+messages received= 0
+signals received= 0
+voluntary context switches= 10437
+involuntary context switches= 4
+
+
+# summary of solver processes directly reported to runsolver:
+#   pid: 3758417
+#   total CPU time (s): 3.92139
+#   total CPU user time (s): 3.74506
+#   total CPU system time (s): 0.176326
+
+??? end of timestamper thread
+runsolver used 0.310732 second user time and 1.06083 second system time
+
+The end

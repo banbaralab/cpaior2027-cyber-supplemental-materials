@@ -1,0 +1,708 @@
+runsolver version 3.4.1 (svn: 3018) Copyright (C) 2010-2013 Olivier ROUSSEL
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+NUMA information:
+  number of nodes: 8
+  memory of node 0: 63700 MiB (53256 MiB free)
+  memory of node 1: 64461 MiB (55470 MiB free)
+  memory of node 2: 64504 MiB (54756 MiB free)
+  memory of node 3: 64504 MiB (55548 MiB free)
+  memory of node 4: 64504 MiB (59530 MiB free)
+  memory of node 5: 64504 MiB (61677 MiB free)
+  memory of node 6: 64504 MiB (60399 MiB free)
+  memory of node 7: 64491 MiB (58952 MiB free)
+  node distances:
+     10  12  12  12  21  21  21  21
+     12  10  12  12  21  21  21  21
+     12  12  10  12  21  21  21  21
+     12  12  12  10  21  21  21  21
+     21  21  21  21  10  12  12  12
+     21  21  21  21  12  10  12  12
+     21  21  21  21  12  12  10  12
+     21  21  21  21  12  12  12  10
+
+command line: /usr/local/bin/runsolver -C 1800 -W 1800 -R 64000 -w /results/model_092__pyboolnet__immutable.watcher -v /results/model_092__pyboolnet__immutable.var -o /results/model_092__pyboolnet__immutable.solver.log python -u /opt/compute_cyclefree_basin.py /bench/BBM/model_092.bnet /bench/BBM/model_092_01.csv --update asynchronous --reduction immutable 
+
+running on 31 cores: 75-86,91-94,188-198,203-206
+
+Enforcing CPUTime limit (soft limit, will send SIGTERM then SIGKILL): 1800 seconds
+Enforcing CPUTime limit (hard limit, will send SIGXCPU): 1830 seconds
+Enforcing wall clock limit (soft limit, will send SIGTERM then SIGKILL): 1800 seconds
+Enforcing RSS+Swap limit (soft limit, will send SIGTERM then SIGKILL): 65536000 KiB
+Linux 4.18.0-553.159.1.el8_10.x86_64
+solver pid=298655, runsolver pid=298625
+Current StackSize limit: 18014398509481983 KiB
+
+
+[startup+0.100104 s]*
+/proc/loadavg: 89.01 89.22 89.10 90/3304 298656
+/proc/meminfo: memFree=470611144/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=16960 memory=14348 CPUtime=0.08 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 2439 0 83 0 6 2 0 0 20 0 1 0 505290151 17367040 3587 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 75 0 0 10 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 4240 3587 1373 2 0 2377 0
+Current children cumulated CPU time: 0.08 s
+Current children cumulated vsize: 16960 KiB
+Current children cumulated memory: 14348 KiB
+
+[startup+0.337537 s]*
+/proc/loadavg: 89.01 89.22 89.10 91/3304 298656
+/proc/meminfo: memFree=470580432/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=31908 memory=25356 CPUtime=0.17 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) D 298625 298655 298565 0 -1 4194304 4871 0 126 0 13 4 0 0 20 0 1 0 505290151 32673792 6339 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 0 0 0 17 75 0 0 20 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 7977 6339 1752 2 0 4800 0
+Current children cumulated CPU time: 0.17 s
+Current children cumulated vsize: 31908 KiB
+Current children cumulated memory: 25356 KiB
+
+[startup+0.536679 s]*
+/proc/loadavg: 89.01 89.22 89.10 90/3304 298656
+/proc/meminfo: memFree=470562876/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=80000 memory=34408 CPUtime=0.24 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) R 298625 298655 298565 0 -1 4456448 6204 0 189 0 18 6 0 0 20 0 1 0 505290151 81920000 8602 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 0 0 0 17 194 0 0 31 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 20000 8602 2748 2 0 6570 0
+Current children cumulated CPU time: 0.24 s
+Current children cumulated vsize: 80000 KiB
+Current children cumulated memory: 34408 KiB
+
+[startup+0.734164 s]*
+/proc/loadavg: 89.01 89.22 89.10 90/3304 298656
+/proc/meminfo: memFree=470512384/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=123864 memory=46968 CPUtime=0.32 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) D 298625 298655 298565 0 -1 4194304 8157 0 263 0 23 9 0 0 20 0 1 0 505290151 126836736 11742 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 0 0 0 17 194 0 0 42 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 30966 11742 3996 2 0 16622 0
+Current children cumulated CPU time: 0.32 s
+Current children cumulated vsize: 123864 KiB
+Current children cumulated memory: 46968 KiB
+
+[startup+1.50028 s]*
+/proc/loadavg: 89.01 89.22 89.10 90/3305 298657
+/proc/meminfo: memFree=470435420/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77196 CPUtime=0.72 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13377 0 378 0 61 11 0 0 20 0 1 0 505290151 170651648 19299 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19299 5942 2 0 22773 0
+[pid=298657] ppid=298655 vsize=6028 memory=3920 CPUtime=0.11 cores=75-86,91-94,187-198,203-206
+/proc/298657/stat : 298657 (BNetToPrime_lin) R 298655 298655 298565 0 -1 4194304 286 0 3 0 11 0 0 0 20 0 1 0 505290301 6172672 980 75497472000 4194304 4299828 140734477097728 0 0 0 0 0 0 0 0 0 17 75 0 0 0 0 0 6397400 6398600 22212608 140734477101968 140734477102059 140734477102059 140734477103005 0
+/proc/298657/statm: 1507 980 844 26 0 170 0
+Current children cumulated CPU time: 0.83 s
+Current children cumulated vsize: 172680 KiB
+Current children cumulated memory: 81116 KiB
+
+[startup+3.10037 s]
+/proc/loadavg: 89.01 89.22 89.10 90/3305 298658
+/proc/meminfo: memFree=469679240/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=65944 memory=25624 CPUtime=1.41 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 3437 0 72 0 141 0 0 0 20 0 1 0 505290314 67526656 6406 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 75 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 16486 6406 1705 913 0 4997 0
+Current children cumulated CPU time: 2.24 s
+Current children cumulated vsize: 232596 KiB
+Current children cumulated memory: 103136 KiB
+heavy processes:
+  %CPU=99 pid=281174 uid=65534 cmd=
+  %CPU=99 pid=281175 uid=65534 cmd=/opt/system/app/lammps/22Dec2022/intel-2022.3-impi-2022.3/bin/lmp_intel_cpu_intelmpi -in BaTiO3_O2_outputPT_idealgas_walllj93_in
+  %CPU=99 pid=281176 uid=65534 cmd=/opt/system/app/lammps/22Dec2022/intel-2022.3-impi-2022.3/bin/lmp_intel_cpu_intelmpi -in BaTiO3_O2_outputPT_idealgas_walllj93_in
+  %CPU=99 pid=281178 uid=65534 cmd=/opt/system/app/lammps/22Dec2022/intel-2022.3-impi-2022.3/bin/lmp_intel_cpu_intelmpi -in BaTiO3_O2_outputPT_idealgas_walllj93_in
+  %CPU=99 pid=281179 uid=65534 cmd=/opt/system/app/lammps/22Dec2022/intel-2022.3-impi-2022.3/bin/lmp_intel_cpu_intelmpi -in BaTiO3_O2_outputPT_idealgas_walllj93_in
+  %CPU=99 pid=281180 uid=65534 cmd=/opt/system/app/lammps/22Dec2022/intel-2022.3-impi-2022.3/bin/lmp_intel_cpu_intelmpi -in BaTiO3_O2_outputPT_idealgas_walllj93_in
+  %CPU=99 pid=281181 uid=65534 cmd=/opt/system/app/lammps/22Dec2022/intel-2022.3-impi-2022.3/bin/lmp_intel_cpu_intelmpi -in BaTiO3_O2_outputPT_idealgas_walllj93_in
+  %CPU=99 pid=281182 uid=65534 cmd=/opt/system/app/lammps/22Dec2022/intel-2022.3-impi-2022.3/bin/lmp_intel_cpu_intelmpi -in BaTiO3_O2_outputPT_idealgas_walllj93_in
+  %CPU=100 pid=283266 uid=65534 cmd=/opt/system/app/matlab/R2025a/bin/glnxa64/MATLAB -singleCompThread -nodisplay -nosplash -batch addpath('/LARGE0/gr20116/a0185811
+  %CPU=99 pid=297964 uid=65534 cmd=/opt/system/app/lammps/22Dec2022/intel-2022.3-impi-2022.3/bin/lmp_intel_cpu_intelmpi -in BaTiO3_O2_outputPT_idealgas_walllj93_in
+  %CPU=99 pid=297965 uid=65534 cmd=/opt/system/app/lammps/22Dec2022/intel-2022.3-impi-2022.3/bin/lmp_intel_cpu_intelmpi -in BaTiO3_O2_outputPT_idealgas_walllj93_in
+  %CPU=99 pid=297966 uid=65534 cmd=/opt/system/app/lammps/22Dec2022/intel-2022.3-impi-2022.3/bin/lmp_intel_cpu_intelmpi -in BaTiO3_O2_outputPT_idealgas_walllj93_in
+  %CPU=99 pid=297968 uid=65534 cmd=/opt/system/app/lammps/22Dec2022/intel-2022.3-impi-2022.3/bin/lmp_intel_cpu_intelmpi -in BaTiO3_O2_outputPT_idealgas_walllj93_in
+  %CPU=99 pid=297969 uid=65534 cmd=/opt/system/app/lammps/22Dec2022/intel-2022.3-impi-2022.3/bin/lmp_intel_cpu_intelmpi -in BaTiO3_O2_outputPT_idealgas_walllj93_in
+  %CPU=99 pid=297970 uid=65534 cmd=/opt/system/app/lammps/22Dec2022/intel-2022.3-impi-2022.3/bin/lmp_intel_cpu_intelmpi -in BaTiO3_O2_outputPT_idealgas_walllj93_in
+  %CPU=99 pid=297971 uid=65534 cmd=/opt/system/app/lammps/22Dec2022/intel-2022.3-impi-2022.3/bin/lmp_intel_cpu_intelmpi -in BaTiO3_O2_outputPT_idealgas_walllj93_in
+  %CPU=99 pid=297972 uid=65534 cmd=/opt/system/app/lammps/22Dec2022/intel-2022.3-impi-2022.3/bin/lmp_intel_cpu_intelmpi -in BaTiO3_O2_outputPT_idealgas_walllj93_in
+  %CPU=99 pid=324998 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=324999 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325001 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325002 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325003 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325004 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325005 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325006 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325007 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325008 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325009 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325010 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325011 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325012 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325013 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325014 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325015 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325016 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325017 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325018 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325019 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325020 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325021 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325022 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325023 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325024 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325025 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325026 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325027 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325028 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325029 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325030 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325031 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325032 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325033 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325034 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325035 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325036 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325037 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325038 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325039 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325040 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325041 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325042 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325043 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325044 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325045 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325046 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325047 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325048 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325049 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325050 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325051 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325052 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325053 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325054 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325055 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325056 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325057 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325058 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325059 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325060 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325061 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=325062 uid=65534 cmd=/opt/system/app/openfoam/10/intel-2022.3-impi-2022.3/OpenFOAM-10/platforms/linux64IcxDPInt32Opt/bin/interFoam -parallel 
+  %CPU=99 pid=1393970 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/284b001/./a.out 
+  %CPU=99 pid=1393983 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/26d7f43/./a.out 
+  %CPU=99 pid=1394045 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/29106ae/./a.out 
+  %CPU=99 pid=1394286 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/291b6b8/./a.out 
+  %CPU=99 pid=1394324 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/29c0bd6/./a.out 
+  %CPU=99 pid=1394371 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/2a5beeb/./a.out 
+  %CPU=99 pid=1394381 uid=65534 cmd=/home/b/b38985/PI/007-18K/MP/2972f3b/./a.out 
+
+[startup+6.30036 s]
+/proc/loadavg: 89.17 89.25 89.11 90/3305 298658
+/proc/meminfo: memFree=470384444/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=72936 memory=32704 CPUtime=4.59 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 5185 0 72 0 459 0 0 0 20 0 1 0 505290314 74686464 8176 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 75 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 18234 8176 1705 913 0 6745 0
+Current children cumulated CPU time: 5.42 s
+Current children cumulated vsize: 239588 KiB
+Current children cumulated memory: 110216 KiB
+
+[startup+12.8316 s]
+/proc/loadavg: 89.16 89.25 89.11 90/3303 298658
+/proc/meminfo: memFree=470409732/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=92020 memory=51752 CPUtime=11.09 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 8427 0 72 0 1108 1 0 0 20 0 1 0 505290314 94228480 12938 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 75 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 23005 12938 1705 913 0 11516 0
+Current children cumulated CPU time: 11.92 s
+Current children cumulated vsize: 258672 KiB
+Current children cumulated memory: 129264 KiB
+
+[startup+25.5004 s]
+/proc/loadavg: 89.12 89.23 89.11 90/3303 298658
+/proc/meminfo: memFree=470372144/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=115640 memory=75308 CPUtime=23.7 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 14326 0 72 0 2367 3 0 0 20 0 1 0 505290314 118415360 18827 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 75 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 28910 18827 1721 913 0 17421 0
+Current children cumulated CPU time: 24.53 s
+Current children cumulated vsize: 282292 KiB
+Current children cumulated memory: 152820 KiB
+
+[startup+51.1005 s]*
+/proc/loadavg: 89.15 89.23 89.11 90/3303 298658
+/proc/meminfo: memFree=470388588/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=138016 memory=97748 CPUtime=49.28 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 19912 0 72 0 4924 4 0 0 20 0 1 0 505290314 141328384 24437 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 75 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 34504 24437 1721 913 0 23015 0
+Current children cumulated CPU time: 50.11 s
+Current children cumulated vsize: 304668 KiB
+Current children cumulated memory: 175260 KiB
+
+[startup+102.301 s]
+/proc/loadavg: 89.20 89.24 89.12 90/3303 298662
+/proc/meminfo: memFree=470329588/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=153628 memory=113324 CPUtime=100.1 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 23815 0 72 0 10005 5 0 0 20 0 1 0 505290314 157315072 28331 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 75 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 38407 28331 1721 913 0 26918 0
+Current children cumulated CPU time: 100.93 s
+Current children cumulated vsize: 320280 KiB
+Current children cumulated memory: 190836 KiB
+
+[startup+162.433 s]
+/proc/loadavg: 89.20 89.24 89.12 90/3304 298668
+/proc/meminfo: memFree=470294196/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=187504 memory=147116 CPUtime=159.94 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 32284 0 72 0 15986 8 0 0 20 0 1 0 505290314 192004096 36779 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 75 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 46876 36779 1721 913 0 35387 0
+Current children cumulated CPU time: 160.77 s
+Current children cumulated vsize: 354156 KiB
+Current children cumulated memory: 224628 KiB
+
+[startup+222.3 s]
+/proc/loadavg: 89.14 89.22 89.12 90/3304 298699
+/proc/meminfo: memFree=470241764/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=189040 memory=148700 CPUtime=219.49 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 32668 0 72 0 21941 8 0 0 20 0 1 0 505290314 193576960 37175 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 75 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 47260 37175 1721 913 0 35771 0
+Current children cumulated CPU time: 220.32 s
+Current children cumulated vsize: 355692 KiB
+Current children cumulated memory: 226212 KiB
+
+[startup+282.328 s]
+/proc/loadavg: 89.26 89.24 89.13 90/3303 298702
+/proc/meminfo: memFree=470165180/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=189040 memory=148700 CPUtime=279.23 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 32668 0 72 0 27915 8 0 0 20 0 1 0 505290314 193576960 37175 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 75 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 47260 37175 1721 913 0 35771 0
+Current children cumulated CPU time: 280.06 s
+Current children cumulated vsize: 355692 KiB
+Current children cumulated memory: 226212 KiB
+
+[startup+342.3 s]
+/proc/loadavg: 89.29 89.24 89.14 90/3300 298705
+/proc/meminfo: memFree=470095412/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=196236 memory=156092 CPUtime=338.91 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 34491 0 72 0 33883 8 0 0 20 0 1 0 505290314 200945664 39023 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 75 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 49059 39023 1721 913 0 37570 0
+Current children cumulated CPU time: 339.74 s
+Current children cumulated vsize: 362888 KiB
+Current children cumulated memory: 233604 KiB
+
+[startup+402.3 s]
+/proc/loadavg: 89.26 89.24 89.14 91/3299 298707
+/proc/meminfo: memFree=470086608/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=196236 memory=156092 CPUtime=398.63 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 34491 0 72 0 39855 8 0 0 20 0 1 0 505290314 200945664 39023 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 75 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 49059 39023 1721 913 0 37570 0
+Current children cumulated CPU time: 399.46 s
+Current children cumulated vsize: 362888 KiB
+Current children cumulated memory: 233604 KiB
+
+[startup+462.3 s]
+/proc/loadavg: 89.15 89.21 89.14 90/3297 298710
+/proc/meminfo: memFree=470080076/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=196972 memory=156620 CPUtime=458.36 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 34651 0 72 0 45827 9 0 0 20 0 1 0 505290314 201699328 39155 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 75 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 49243 39155 1721 913 0 37754 0
+Current children cumulated CPU time: 459.19 s
+Current children cumulated vsize: 363624 KiB
+Current children cumulated memory: 234132 KiB
+
+[startup+522.3 s]
+/proc/loadavg: 89.15 89.20 89.14 93/3299 298753
+/proc/meminfo: memFree=469999000/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=206120 memory=165860 CPUtime=518.07 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 36938 0 72 0 51798 9 0 0 20 0 1 0 505290314 211066880 41465 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 75 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 51530 41465 1721 913 0 40041 0
+Current children cumulated CPU time: 518.9 s
+Current children cumulated vsize: 372772 KiB
+Current children cumulated memory: 243372 KiB
+
+[startup+582.3 s]
+/proc/loadavg: 89.14 89.19 89.14 90/3299 298755
+/proc/meminfo: memFree=469972360/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=206600 memory=166388 CPUtime=577.78 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 37074 0 72 0 57769 9 0 0 20 0 1 0 505290314 211558400 41597 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 75 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 51650 41597 1721 913 0 40161 0
+Current children cumulated CPU time: 578.61 s
+Current children cumulated vsize: 373252 KiB
+Current children cumulated memory: 243900 KiB
+
+[startup+642.3 s]
+/proc/loadavg: 89.13 89.18 89.14 90/3299 298758
+/proc/meminfo: memFree=469928492/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=213988 memory=173780 CPUtime=637.51 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 38937 0 72 0 63741 10 0 0 20 0 1 0 505290314 219123712 43445 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 75 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 53497 43445 1721 913 0 42008 0
+Current children cumulated CPU time: 638.34 s
+Current children cumulated vsize: 380640 KiB
+Current children cumulated memory: 251292 KiB
+
+[startup+702.301 s]*
+/proc/loadavg: 89.15 89.18 89.14 90/3298 298760
+/proc/meminfo: memFree=469925428/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=217636 memory=177476 CPUtime=697.33 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 39841 0 72 0 69723 10 0 0 20 0 1 0 505290314 222859264 44369 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 75 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 54409 44369 1721 913 0 42920 0
+Current children cumulated CPU time: 698.16 s
+Current children cumulated vsize: 384288 KiB
+Current children cumulated memory: 254988 KiB
+
+[startup+762.3 s]
+/proc/loadavg: 89.16 89.17 89.14 90/3299 298764
+/proc/meminfo: memFree=469925932/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=217636 memory=177476 CPUtime=756.94 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 39841 0 72 0 75684 10 0 0 20 0 1 0 505290314 222859264 44369 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 75 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 54409 44369 1721 913 0 42920 0
+Current children cumulated CPU time: 757.77 s
+Current children cumulated vsize: 384288 KiB
+Current children cumulated memory: 254988 KiB
+
+[startup+822.431 s]
+/proc/loadavg: 89.39 89.22 89.15 90/3297 298796
+/proc/meminfo: memFree=469930376/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=223680 memory=183284 CPUtime=816.78 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 41336 0 72 0 81667 11 0 0 20 0 1 0 505290314 229048320 45821 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 75 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 55920 45821 1721 913 0 44431 0
+Current children cumulated CPU time: 817.61 s
+Current children cumulated vsize: 390332 KiB
+Current children cumulated memory: 260796 KiB
+
+[startup+882.3 s]
+/proc/loadavg: 89.20 89.19 89.15 90/3298 298812
+/proc/meminfo: memFree=469839120/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=229244 memory=189092 CPUtime=876.37 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 42743 0 72 0 87626 11 0 0 20 0 1 0 505290314 234745856 47273 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 75 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 57311 47273 1721 913 0 45822 0
+Current children cumulated CPU time: 877.2 s
+Current children cumulated vsize: 395896 KiB
+Current children cumulated memory: 266604 KiB
+
+[startup+942.332 s]
+/proc/loadavg: 89.13 89.17 89.14 90/3298 298816
+/proc/meminfo: memFree=469802752/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=231324 memory=190940 CPUtime=936.12 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 43247 0 72 0 93600 12 0 0 20 0 1 0 505290314 236875776 47735 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 75 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 57831 47735 1721 913 0 46342 0
+Current children cumulated CPU time: 936.95 s
+Current children cumulated vsize: 397976 KiB
+Current children cumulated memory: 268452 KiB
+
+[startup+1002.3 s]
+/proc/loadavg: 89.31 89.20 89.15 90/3297 298818
+/proc/meminfo: memFree=469793580/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=232764 memory=192524 CPUtime=995.81 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 43631 0 72 0 99569 12 0 0 20 0 1 0 505290314 238350336 48131 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 75 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 58191 48131 1721 913 0 46702 0
+Current children cumulated CPU time: 996.64 s
+Current children cumulated vsize: 399416 KiB
+Current children cumulated memory: 270036 KiB
+
+[startup+1062.3 s]
+/proc/loadavg: 90.16 89.47 89.25 90/3297 298820
+/proc/meminfo: memFree=468609196/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=232764 memory=192524 CPUtime=1055.53 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 43631 0 72 0 105541 12 0 0 20 0 1 0 505290314 238350336 48131 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 75 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 58191 48131 1721 913 0 46702 0
+Current children cumulated CPU time: 1056.36 s
+Current children cumulated vsize: 399416 KiB
+Current children cumulated memory: 270036 KiB
+
+[startup+1122.3 s]
+/proc/loadavg: 89.47 89.40 89.24 90/3299 298835
+/proc/meminfo: memFree=468628564/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=234108 memory=193844 CPUtime=1115.24 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 43935 0 72 0 111512 12 0 0 20 0 1 0 505290314 239726592 48461 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 75 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 58527 48461 1721 913 0 47038 0
+Current children cumulated CPU time: 1116.07 s
+Current children cumulated vsize: 400760 KiB
+Current children cumulated memory: 271356 KiB
+
+[startup+1182.3 s]
+/proc/loadavg: 89.30 89.37 89.23 90/3296 298864
+/proc/meminfo: memFree=465987472/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=234108 memory=193844 CPUtime=1174.96 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 43935 0 72 0 117484 12 0 0 20 0 1 0 505290314 239726592 48461 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 75 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 58527 48461 1721 913 0 47038 0
+Current children cumulated CPU time: 1175.79 s
+Current children cumulated vsize: 400760 KiB
+Current children cumulated memory: 271356 KiB
+
+[startup+1242.3 s]
+/proc/loadavg: 89.39 89.40 89.26 90/3296 298867
+/proc/meminfo: memFree=468527456/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=234364 memory=194108 CPUtime=1234.67 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 43999 0 72 0 123455 12 0 0 20 0 1 0 505290314 239988736 48527 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 75 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 58591 48527 1721 913 0 47102 0
+Current children cumulated CPU time: 1235.5 s
+Current children cumulated vsize: 401016 KiB
+Current children cumulated memory: 271620 KiB
+
+[startup+1302.3 s]
+/proc/loadavg: 89.29 89.37 89.26 90/3296 298869
+/proc/meminfo: memFree=468524968/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=234364 memory=194108 CPUtime=1294.39 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 44023 0 72 0 129427 12 0 0 20 0 1 0 505290314 239988736 48527 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 84 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 58591 48527 1721 913 0 47102 0
+Current children cumulated CPU time: 1295.22 s
+Current children cumulated vsize: 401016 KiB
+Current children cumulated memory: 271620 KiB
+
+[startup+1362.3 s]*
+/proc/loadavg: 90.90 89.72 89.38 90/3297 298873
+/proc/meminfo: memFree=468632432/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=235164 memory=194900 CPUtime=1354.21 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 44223 0 72 0 135409 12 0 0 20 0 1 0 505290314 240807936 48725 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 84 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 58791 48725 1721 913 0 47302 0
+Current children cumulated CPU time: 1355.04 s
+Current children cumulated vsize: 401816 KiB
+Current children cumulated memory: 272412 KiB
+
+[startup+1422.3 s]
+/proc/loadavg: 89.82 89.62 89.36 90/3297 298904
+/proc/meminfo: memFree=468598060/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=237244 memory=197012 CPUtime=1413.81 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 44719 0 72 0 141369 12 0 0 20 0 1 0 505290314 242937856 49253 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 84 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 59311 49253 1721 913 0 47822 0
+Current children cumulated CPU time: 1414.64 s
+Current children cumulated vsize: 403896 KiB
+Current children cumulated memory: 274524 KiB
+
+[startup+1482.43 s]
+/proc/loadavg: 89.50 89.55 89.36 90/3297 298906
+/proc/meminfo: memFree=468562816/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=237564 memory=197276 CPUtime=1473.66 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 44823 0 72 0 147353 13 0 0 20 0 1 0 505290314 243265536 49319 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 84 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 59391 49319 1721 913 0 47902 0
+Current children cumulated CPU time: 1474.49 s
+Current children cumulated vsize: 404216 KiB
+Current children cumulated memory: 274788 KiB
+
+[startup+1542.3 s]
+/proc/loadavg: 89.29 89.48 89.34 90/3298 298912
+/proc/meminfo: memFree=468495580/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=239896 memory=199652 CPUtime=1533.24 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 45390 0 72 0 153311 13 0 0 20 0 1 0 505290314 245653504 49913 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 84 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 59974 49913 1721 913 0 48485 0
+Current children cumulated CPU time: 1534.07 s
+Current children cumulated vsize: 406548 KiB
+Current children cumulated memory: 277164 KiB
+
+[startup+1602.33 s]
+/proc/loadavg: 89.15 89.41 89.33 90/3299 298915
+/proc/meminfo: memFree=468561160/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=240376 memory=199916 CPUtime=1592.98 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 45502 0 72 0 159285 13 0 0 20 0 1 0 505290314 246145024 49979 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 84 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 60094 49979 1721 913 0 48605 0
+Current children cumulated CPU time: 1593.81 s
+Current children cumulated vsize: 407028 KiB
+Current children cumulated memory: 277428 KiB
+
+[startup+1662.3 s]
+/proc/loadavg: 89.27 89.39 89.33 90/3299 298917
+/proc/meminfo: memFree=468505216/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=240376 memory=199916 CPUtime=1652.66 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 45502 0 72 0 165253 13 0 0 20 0 1 0 505290314 246145024 49979 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 84 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 60094 49979 1721 913 0 48605 0
+Current children cumulated CPU time: 1653.49 s
+Current children cumulated vsize: 407028 KiB
+Current children cumulated memory: 277428 KiB
+
+[startup+1722.3 s]
+/proc/loadavg: 89.92 89.62 89.41 90/3298 298958
+/proc/meminfo: memFree=468580908/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=240376 memory=200180 CPUtime=1712.38 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 45518 0 72 0 171225 13 0 0 20 0 1 0 505290314 246145024 50045 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 84 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 60094 50045 1721 913 0 48605 0
+Current children cumulated CPU time: 1713.21 s
+Current children cumulated vsize: 407028 KiB
+Current children cumulated memory: 277692 KiB
+
+[startup+1782.3 s]
+/proc/loadavg: 89.63 89.60 89.42 90/3297 298960
+/proc/meminfo: memFree=468544756/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=244728 memory=204404 CPUtime=1772.09 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 46606 0 72 0 177196 13 0 0 20 0 1 0 505290314 250601472 51101 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 84 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 61182 51101 1721 913 0 49693 0
+Current children cumulated CPU time: 1772.92 s
+Current children cumulated vsize: 411380 KiB
+Current children cumulated memory: 281916 KiB
+
+
+
+Maximum wall clock time exceeded: sending SIGTERM then SIGKILL
+
+[startup+1800 s]
+/proc/loadavg: 89.56 89.58 89.42 90/3297 298962
+/proc/meminfo: memFree=468521644/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=245048 memory=204932 CPUtime=1789.7 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 46702 0 72 0 178957 13 0 0 20 0 1 0 505290314 250929152 51233 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 84 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 61262 51233 1721 913 0 49773 0
+Current children cumulated CPU time: 1790.53 s
+Current children cumulated vsize: 411700 KiB
+Current children cumulated memory: 282444 KiB
+
+Sending SIGTERM to process tree (bottom up)
+Sleeping 2 seconds
+
+[startup+1800.01 s]
+# the end of solver process 298655 was just reported to runsolver
+# cumulated CPU time of all completed processes:  user=0.744366 s, system=0.148315 s
+
+[startup+1800.01 s]
+# the end of solver process 298658 was just reported to runsolver
+# cumulated CPU time of all completed processes:  user=1790.32 s, system=0.296606 s
+# this solver process was not waited by its parent and was adopted by runsolver
+
+Solver just ended.
+??? end of watcher thread
+Dumping a history of the last processes samples
+
+[startup+1800 s]
+/proc/loadavg: 89.56 89.58 89.42 90/3297 298962
+/proc/meminfo: memFree=468521644/527542236 swapFree=31736060/33554428
+[pid=298655] ppid=298625 vsize=166652 memory=77512 CPUtime=0.83 cores=75-86,91-94,187-198,203-206
+/proc/298655/stat : 298655 (python) S 298625 298655 298565 0 -1 4194304 13452 290 378 4 61 11 11 0 20 0 1 0 505290151 170651648 19378 75497472000 93870390562816 93870390567249 140728231003456 0 0 0 0 16781312 2 1 0 0 17 194 0 0 62 0 0 93870390578608 93870390579224 93870422417408 140728231005092 140728231005232 140728231005232 140728231006178 0
+/proc/298655/statm: 41663 19378 5959 2 0 22773 0
+[pid=298658] ppid=298655 vsize=245048 memory=204932 CPUtime=1789.7 cores=75-86,91-94,187-198,203-206
+/proc/298658/stat : 298658 (NuSMVa_linux64) R 298655 298655 298565 0 -1 4194304 46702 0 72 0 178957 13 0 0 20 0 1 0 505290314 250929152 51233 75497472000 4194304 7931321 140722328731936 0 0 0 0 0 512 0 0 0 17 84 0 0 4 0 0 10030016 10037704 22659072 140722328738599 140722328738737 140722328738737 140722328739750 0
+/proc/298658/statm: 61262 51233 1721 913 0 49773 0
+Current children cumulated CPU time: 1790.53 s
+Current children cumulated vsize: 411700 KiB
+Current children cumulated memory: 282444 KiB
+
+Child ended because it received signal 15 (SIGTERM)
+Real time (s): 1800.01
+CPU time (s): 1790.62
+CPU user time (s): 1790.32
+CPU system time (s): 0.296606
+CPU usage (%): 99.4782
+Max. virtual memory (cumulated for all children) (KiB): 411700
+Max. memory (cumulated for all children) (KiB): 282444
+
+getrusage(RUSAGE_CHILDREN,...) data:
+user time used= 1790.32
+system time used= 0.296606
+maximum resident set size= 204980
+integral shared memory size= 0
+integral unshared data size= 0
+integral unshared stack size= 0
+page reclaims= 61117
+page faults= 454
+swaps= 0
+block input operations= 98664
+block output operations= 48
+messages sent= 0
+messages received= 0
+signals received= 0
+voluntary context switches= 10413
+involuntary context switches= 650
+
+
+# summary of solver processes directly reported to runsolver:
+#   pid: 298655,298658
+#   total CPU time (s): 1790.62
+#   total CPU user time (s): 1790.32
+#   total CPU system time (s): 0.296606
+
+??? end of timestamper thread
+runsolver used 43.7668 second user time and 173.085 second system time
+
+The end

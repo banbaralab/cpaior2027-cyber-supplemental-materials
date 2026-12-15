@@ -1,0 +1,17 @@
+Reduction mode: none
+Converting original BNET to primes...
+Original variables: 150
+Immutable pruned variables: 0
+Sink-SCC pruned variables: 0
+Total pruned variables: 0
+Retained variables: 150
+INFO created /tmp/pyboolnet_hugi1d30
+ERROR nusmv did not respond with return code 0: cmd=/usr/local/lib/python3.10/site-packages/pyboolnet/binaries/NuSMV-a/NuSMVa_linux64 -dcx -dynamic -df -coi -a print /tmp/pyboolnet_hugi1d30, return_code=-15 output='*** This is NuSMV-A (compiled on Mon Aug  7 15:29:54 2017)\n*** NuSMV-A is an extension of NuSMV 2.6.0\n*** For more information on NuSMV-A see <http://github.com/hklarner/NuSMV-A>\n*** Enabled addons are: compass\n*** For more information on NuSMV see <http://nusmv.fbk.eu>\n*** or email to <nusmv-users@list.fbk.eu>.\n*** Please report bugs to <Please report bugs to <nusmv-users@fbk.eu>>\n\n*** Copyright (c) 2010-2014, Fondazione Bruno Kessler\n\n*** This version of NuSMV is linked to the CUDD library version 2.4.1\n*** Copyright (c) 1995-2004, Regents of the University of Colorado\n\n*** This version of NuSMV is linked to the MiniSat SAT solver. \n*** See http://minisat.se/MiniSat.html\n*** Copyright (c) 2003-2006, Niklas Een, Niklas Sorensson\n*** Copyright (c) 2007-2010, Niklas Sorensson\n\n', error=b''
+Traceback (most recent call last):
+  File "/opt/compute_cyclefree_basin.py", line 154, in <module>
+    main()
+  File "/opt/compute_cyclefree_basin.py", line 142, in main
+    result = compute(args.bnet_file, load_attractor_csv(args.attractor_csv),
+  File "/opt/compute_cyclefree_basin.py", line 77, in compute
+    return cycle_free_basin(primes=primes, update=update, subspace=target, minimize=minimize)
+  File "/usr/local/lib/python3.10/site-packages/pyboolnet/basins_of_attraction.py", line 95, in cycle_free_basin

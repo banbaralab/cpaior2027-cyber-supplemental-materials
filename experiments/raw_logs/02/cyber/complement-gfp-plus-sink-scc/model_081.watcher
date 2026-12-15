@@ -1,0 +1,106 @@
+runsolver version 3.4.1 (svn: 3018) Copyright (C) 2010-2013 Olivier ROUSSEL
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+NUMA information:
+  number of nodes: 8
+  memory of node 0: 63700 MiB (48781 MiB free)
+  memory of node 1: 64504 MiB (52295 MiB free)
+  memory of node 2: 64504 MiB (60661 MiB free)
+  memory of node 3: 64504 MiB (55036 MiB free)
+  memory of node 4: 64504 MiB (58282 MiB free)
+  memory of node 5: 64504 MiB (57585 MiB free)
+  memory of node 6: 64461 MiB (60547 MiB free)
+  memory of node 7: 64491 MiB (54694 MiB free)
+  node distances:
+     10  12  12  12  21  21  21  21
+     12  10  12  12  21  21  21  21
+     12  12  10  12  21  21  21  21
+     12  12  12  10  21  21  21  21
+     21  21  21  21  10  12  12  12
+     21  21  21  21  12  10  12  12
+     21  21  21  21  12  12  10  12
+     21  21  21  21  12  12  12  10
+
+command line: /usr/local/bin/runsolver -C 1800 -W 1800 -R 64000 -w /results/model_081__02__enable-dual-gfp+sink-scc.watcher -v /results/model_081__02__enable-dual-gfp+sink-scc.var -o /results/model_081__02__enable-dual-gfp+sink-scc.solver.log cyber -basin12 /benchmarks/BBM/model_081_02.csv --basin12-all-off --basin12-enable dual-gfp,sink-scc --basin12-order dependency /benchmarks/BBM/model_081.bnet 
+
+running on 32 cores: 44-59,156-171
+
+Enforcing CPUTime limit (soft limit, will send SIGTERM then SIGKILL): 1800 seconds
+Enforcing CPUTime limit (hard limit, will send SIGXCPU): 1830 seconds
+Enforcing wall clock limit (soft limit, will send SIGTERM then SIGKILL): 1800 seconds
+Enforcing RSS+Swap limit (soft limit, will send SIGTERM then SIGKILL): 65536000 KiB
+Linux 4.18.0-553.190.1.el8_10.x86_64
+solver pid=3951610, runsolver pid=3951581
+Current StackSize limit: 18014398509481983 KiB
+
+
+[startup+0.100117 s]*
+/proc/loadavg: 73.85 69.31 69.19 90/2935 3951611
+/proc/meminfo: memFree=458632260/527542228 swapFree=33462268/33554428
+[pid=3951610] ppid=3951581 vsize=4864 memory=3108 CPUtime=0.2 cores=44-59,156-171
+/proc/3951610/stat : 3951610 (cyber) R 3951581 3951610 3951518 0 -1 4194304 1760 0 10 0 19 1 0 0 20 0 1 0 57320769 4980736 777 75497472000 94023096741888 94023097418941 140732158316624 0 0 0 0 4096 1088 0 0 0 17 168 0 0 0 0 0 94023097518152 94023097536608 94023109193728 140732158323784 140732158323943 140732158323943 140732158324707 0
+/proc/3951610/statm: 1216 777 606 166 0 243 0
+Current children cumulated CPU time: 0.2 s
+Current children cumulated vsize: 4864 KiB
+Current children cumulated memory: 3108 KiB
+
+[startup+0.316038 s]*
+/proc/loadavg: 73.85 69.31 69.19 90/2935 3951611
+/proc/meminfo: memFree=458631000/527542228 swapFree=33462268/33554428
+[pid=3951610] ppid=3951581 vsize=4884 memory=3156 CPUtime=0.41 cores=44-59,156-171
+/proc/3951610/stat : 3951610 (cyber) R 3951581 3951610 3951518 0 -1 4194304 2355 0 10 0 40 1 0 0 20 0 1 0 57320769 5001216 789 75497472000 94023096741888 94023097418941 140732158316624 0 0 0 0 4096 1088 0 0 0 17 168 0 0 0 0 0 94023097518152 94023097536608 94023109193728 140732158323784 140732158323943 140732158323943 140732158324707 0
+/proc/3951610/statm: 1221 789 606 166 0 248 0
+Current children cumulated CPU time: 0.41 s
+Current children cumulated vsize: 4884 KiB
+Current children cumulated memory: 3156 KiB
+
+[startup+0.52515 s]
+# the end of solver process 3951610 was just reported to runsolver
+# cumulated CPU time of all completed processes:  user=0.496619 s, system=0.032211 s
+
+Solver just ended.
+??? end of watcher thread
+Dumping a history of the last processes samples
+
+Child status: 0
+Real time (s): 0.525195
+CPU time (s): 0.52883
+CPU user time (s): 0.496619
+CPU system time (s): 0.032211
+CPU usage (%): 100.692
+Max. virtual memory (cumulated for all children) (KiB): 4884
+Max. memory (cumulated for all children) (KiB): 3156
+
+getrusage(RUSAGE_CHILDREN,...) data:
+user time used= 0.496619
+system time used= 0.032211
+maximum resident set size= 22676
+integral shared memory size= 0
+integral unshared data size= 0
+integral unshared stack size= 0
+page reclaims= 2888
+page faults= 11
+swaps= 0
+block input operations= 1808
+block output operations= 16
+messages sent= 0
+messages received= 0
+signals received= 0
+voluntary context switches= 413
+involuntary context switches= 5
+
+
+# summary of solver processes directly reported to runsolver:
+#   pid: 3951610
+#   total CPU time (s): 0.52883
+#   total CPU user time (s): 0.496619
+#   total CPU system time (s): 0.032211
+
+??? end of timestamper thread
+runsolver used 0.1122 second user time and 0.359764 second system time
+
+The end

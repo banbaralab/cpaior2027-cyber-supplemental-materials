@@ -1,0 +1,126 @@
+runsolver version 3.4.1 (svn: 3018) Copyright (C) 2010-2013 Olivier ROUSSEL
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+NUMA information:
+  number of nodes: 8
+  memory of node 0: 63700 MiB (36565 MiB free)
+  memory of node 1: 64504 MiB (16375 MiB free)
+  memory of node 2: 64504 MiB (47280 MiB free)
+  memory of node 3: 64504 MiB (55413 MiB free)
+  memory of node 4: 64504 MiB (15670 MiB free)
+  memory of node 5: 64461 MiB (47484 MiB free)
+  memory of node 6: 64504 MiB (52779 MiB free)
+  memory of node 7: 64491 MiB (21965 MiB free)
+  node distances:
+     10  12  12  12  21  21  21  21
+     12  10  12  12  21  21  21  21
+     12  12  10  12  21  21  21  21
+     12  12  12  10  21  21  21  21
+     21  21  21  21  10  12  12  12
+     21  21  21  21  12  10  12  12
+     21  21  21  21  12  12  10  12
+     21  21  21  21  12  12  12  10
+
+command line: /usr/local/bin/runsolver -C 1800 -W 1800 -R 64000 -w /results/model_070__02__dependency-order.watcher -v /results/model_070__02__dependency-order.var -o /results/model_070__02__dependency-order.solver.log cyber -basin12 /benchmarks/BBM/model_070_02.csv --basin12-disable dependency-order --basin12-order dependency /benchmarks/BBM/model_070.bnet 
+
+running on 17 cores: 62-67,73,75,85,99-102,111,197,211,223
+
+Enforcing CPUTime limit (soft limit, will send SIGTERM then SIGKILL): 1800 seconds
+Enforcing CPUTime limit (hard limit, will send SIGXCPU): 1830 seconds
+Enforcing wall clock limit (soft limit, will send SIGTERM then SIGKILL): 1800 seconds
+Enforcing RSS+Swap limit (soft limit, will send SIGTERM then SIGKILL): 65536000 KiB
+Linux 4.18.0-553.190.1.el8_10.x86_64
+Current StackSize limit: 18014398509481983 KiB
+
+solver pid=3355043, runsolver pid=3355015
+
+[startup+0.100094 s]*
+/proc/loadavg: 50.48 50.06 51.26 54/3166 3355044
+/proc/meminfo: memFree=300575096/527542240 swapFree=33554428/33554428
+[pid=3355043] ppid=3355015 vsize=4932 memory=3296 CPUtime=0.2 cores=56,58,62-67,73,75,85,99-102,111,168,170,174-179,185,187,197,211-214,223
+/proc/3355043/stat : 3355043 (cyber) R 3355015 3355043 3354948 0 -1 4194304 3083 0 10 0 20 0 0 0 20 0 1 0 50922605 5050368 824 75497472000 94346004897792 94346005574845 140721135850384 0 0 0 0 4096 1088 0 0 0 17 85 0 0 0 0 0 94346005674056 94346005692512 94346016419840 140721135852634 140721135852775 140721135852775 140721135853539 0
+/proc/3355043/statm: 1233 824 612 166 0 260 0
+Current children cumulated CPU time: 0.2 s
+Current children cumulated vsize: 4932 KiB
+Current children cumulated memory: 3296 KiB
+
+[startup+0.317362 s]*
+/proc/loadavg: 50.48 50.06 51.26 60/3166 3355044
+/proc/meminfo: memFree=300557040/527542240 swapFree=33554428/33554428
+[pid=3355043] ppid=3355015 vsize=4820 memory=3268 CPUtime=0.42 cores=56,58,62-67,73,75,85,99-102,111,168,170,174-179,185,187,197,211-214,223
+/proc/3355043/stat : 3355043 (cyber) R 3355015 3355043 3354948 0 -1 4194304 5822 0 10 0 41 1 0 0 20 0 1 0 50922605 4935680 817 75497472000 94346004897792 94346005574845 140721135850384 0 0 0 0 4096 1088 0 0 0 17 85 0 0 0 0 0 94346005674056 94346005692512 94346016419840 140721135852634 140721135852775 140721135852775 140721135853539 0
+/proc/3355043/statm: 1205 817 612 166 0 232 0
+Current children cumulated CPU time: 0.42 s
+Current children cumulated vsize: 4820 KiB
+Current children cumulated memory: 3268 KiB
+
+[startup+0.515601 s]*
+/proc/loadavg: 50.48 50.06 51.26 60/3165 3355044
+/proc/meminfo: memFree=300599316/527542240 swapFree=33554428/33554428
+[pid=3355043] ppid=3355015 vsize=4732 memory=3036 CPUtime=0.61 cores=56,58,62-67,73,75,85,99-102,111,168,170,174-179,185,187,197,211-214,223
+/proc/3355043/stat : 3355043 (cyber) R 3355015 3355043 3354948 0 -1 4194304 7669 0 10 0 60 1 0 0 20 0 1 0 50922605 4845568 759 75497472000 94346004897792 94346005574845 140721135850384 0 0 0 0 4096 1088 0 0 0 17 85 0 0 0 0 0 94346005674056 94346005692512 94346016419840 140721135852634 140721135852775 140721135852775 140721135853539 0
+/proc/3355043/statm: 1183 759 612 166 0 210 0
+Current children cumulated CPU time: 0.61 s
+Current children cumulated vsize: 4732 KiB
+Current children cumulated memory: 3036 KiB
+
+[startup+0.689576 s]
+# the end of solver process 3355043 was just reported to runsolver
+# cumulated CPU time of all completed processes:  user=0.667419 s, system=0.029126 s
+
+Solver just ended.
+??? end of watcher thread
+Dumping a history of the last processes samples
+
+[startup+0.515601 s]*
+/proc/loadavg: 50.48 50.06 51.26 60/3165 3355044
+/proc/meminfo: memFree=300599316/527542240 swapFree=33554428/33554428
+[pid=3355043] ppid=3355015 vsize=4732 memory=3036 CPUtime=0.61 cores=56,58,62-67,73,75,85,99-102,111,168,170,174-179,185,187,197,211-214,223
+/proc/3355043/stat : 3355043 (cyber) R 3355015 3355043 3354948 0 -1 4194304 7669 0 10 0 60 1 0 0 20 0 1 0 50922605 4845568 759 75497472000 94346004897792 94346005574845 140721135850384 0 0 0 0 4096 1088 0 0 0 17 85 0 0 0 0 0 94346005674056 94346005692512 94346016419840 140721135852634 140721135852775 140721135852775 140721135853539 0
+/proc/3355043/statm: 1183 759 612 166 0 210 0
+Current children cumulated CPU time: 0.61 s
+Current children cumulated vsize: 4732 KiB
+Current children cumulated memory: 3036 KiB
+
+Child status: 0
+Real time (s): 0.689623
+CPU time (s): 0.696545
+CPU user time (s): 0.667419
+CPU system time (s): 0.029126
+CPU usage (%): 101.004
+Max. virtual memory (cumulated for all children) (KiB): 4932
+Max. memory (cumulated for all children) (KiB): 3296
+
+getrusage(RUSAGE_CHILDREN,...) data:
+user time used= 0.667419
+system time used= 0.029126
+maximum resident set size= 22748
+integral shared memory size= 0
+integral unshared data size= 0
+integral unshared stack size= 0
+page reclaims= 8527
+page faults= 11
+swaps= 0
+block input operations= 1808
+block output operations= 16
+messages sent= 0
+messages received= 0
+signals received= 0
+voluntary context switches= 406
+involuntary context switches= 1
+
+
+# summary of solver processes directly reported to runsolver:
+#   pid: 3355043
+#   total CPU time (s): 0.696545
+#   total CPU user time (s): 0.667419
+#   total CPU system time (s): 0.029126
+
+??? end of timestamper thread
+runsolver used 0.135039 second user time and 0.456278 second system time
+
+The end
